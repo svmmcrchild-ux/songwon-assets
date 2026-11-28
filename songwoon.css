@@ -5213,3 +5213,14 @@ html[data-color-scheme="dark"] :is(#search_menu,.sw-search-form) input::placehol
 .sw-sheet.sw-scenario .sw-sheet-tabs > details:nth-of-type(2)>summary{left:25%;}
 .sw-sheet.sw-scenario .sw-sheet-tabs > details:nth-of-type(3)>summary{left:50%;}
 .sw-sheet.sw-scenario .sw-sheet-tabs > details:nth-of-type(4)>summary{left:75%;}
+
+/* SONGWON — Registre : bandeau HRP */
+.sw-register .sw-resident{flex-direction:column;gap:8px}
+.sw-register .sw-resident-main{display:flex;align-items:stretch;gap:12px;min-width:0}
+.sw-register .sw-resident-avatar{flex:0 0 27%;max-width:150px}
+.sw-register .sw-resident-footer{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:auto}
+.sw-register .sw-resident-visit{margin:0;padding:0;border:0;border-image:none}
+.sw-register .sw-resident-hrp{display:flex;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;background:var(--neutral);border:var(--border);border-radius:5px 12px 5px 8px;padding:7px 10px;font-size:12px;overflow-wrap:anywhere}
+.sw-register .sw-resident-hrp>div{min-width:0;max-width:100%}
+.sw-register .sw-resident-hrp b{color:var(--contrastLight)}
+@media(max-width:520px){.sw-register .sw-resident-avatar{flex-basis:30%}}
