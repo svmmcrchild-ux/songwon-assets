@@ -5029,12 +5029,21 @@ html[data-color-scheme="dark"] :is(#search_menu,.sw-search-form) input::placehol
 @media(max-width:550px){#sw-carnets .sc-body{grid-template-columns:1fr;}#sw-carnets .sc-menu{padding:0 0 10px;}#sw-carnets h2{font-size:23px;}#sw-carnets .sc-tabs button{font-size:13px;}}
 
 /* SONGWON — V62.8 : panneau élargi et espace communautaire */
-#sw-carnets{--sc-olive:#626c46;--sc-olive-selected:#dce1d2;}
-[data-color-scheme="dark"] #sw-carnets{--sc-olive:#c2cda2;--sc-olive-selected:#39483e;}
-#sw-carnets[data-space="community"]{--sc-accent:var(--sc-olive);--sc-warm:var(--sc-olive);--sc-selected:var(--sc-olive-selected);}
+#sw-carnets{--sc-beige:#796047;--sc-beige-selected:#e4d8c8;}
+[data-color-scheme="dark"] #sw-carnets{--sc-beige:#dec9b3;--sc-beige-selected:#48423b;}
+#sw-carnets[data-space="public"]{--sc-accent:var(--sc-beige);--sc-warm:var(--sc-beige);--sc-selected:var(--sc-beige-selected);}
 #sw-carnets .sc-panel{width:min(1500px,84vw,calc(100vw - 24px));}
 #sw-carnets .sc-tabs{grid-template-columns:repeat(3,minmax(0,1fr));}
 #sw-carnets .sc-tabs button{min-width:0;overflow-wrap:anywhere;}
 #sw-carnets[data-space="community"] .sc-quick::before{content:'Les petites annonces de Songwon';}
 @media(max-width:800px){#sw-carnets .sc-panel{width:calc(100vw - 24px);}}
 @media(max-width:550px){#sw-carnets .sc-panel{inset:0;width:100%;border-radius:0;}#sw-carnets .sc-tabs{margin-inline:10px;gap:3px;}#sw-carnets .sc-tabs button{font-size:12px;}#sw-carnets .sc-tabs button small{font-size:10px;}#sw-carnets .sc-body{padding-inline:12px;}#sw-carnets .sc-menu button{min-width:0;overflow-wrap:anywhere;}}
+
+/* SONGWON — V62.10 : palette bleu pétrole, beige, terracotta */
+#sw-carnets[data-space="private"]{--sc-accent:#41676c;--sc-warm:var(--sc-accent);--sc-selected:#d9ded8;}
+[data-color-scheme="dark"] #sw-carnets[data-space="private"]{--sc-accent:#a3c4c6;--sc-selected:#36565c;}
+#sw-carnets[data-space="community"]{--sc-accent:var(--sc-warm);--sc-selected:#e5d5cd;}
+[data-color-scheme="dark"] #sw-carnets[data-space="community"]{--sc-selected:#503d38;}
+#sw-carnets .sc-note{border-left-color:var(--sc-accent);}
+#sw-carnets button:focus:not(:focus-visible){outline:none!important;box-shadow:none!important;}
+#sw-carnets button:focus-visible{outline:2px solid var(--sc-accent);outline-offset:-2px;}
