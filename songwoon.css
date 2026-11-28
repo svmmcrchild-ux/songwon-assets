@@ -4556,7 +4556,7 @@ body:has(.sw-topic-page) .songwon-header-subtitle { display:none !important; }
 @media(max-width:800px){ .sw-edit-grid{grid-template-columns:1fr;} .sw-edit-account #ucp .panel dt,.sw-edit-account #ucp .panel dd{float:none!important;width:auto!important;margin-left:0!important;} }
 
 /* V30 — répartition compacte et champs extensibles */
-.sw-edit-grid { align-items:stretch; }
+.sw-edit-grid { align-items:start; }
 .sw-edit-section[hidden] { display:none!important; }
 .sw-edit-section-2,.sw-edit-section-3 { grid-column:1/-1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px 18px; }
 .sw-edit-section-3 { grid-template-columns:repeat(6,minmax(0,1fr)); }
@@ -5027,203 +5027,14 @@ html[data-color-scheme="dark"] :is(#search_menu,.sw-search-form) input::placehol
 #sw-carnets .sc-quick button::after{content:'›';font-size:18px;line-height:1;}
 #sw-carnets .sc-quick button:hover{background:var(--sc-selected);}
 @media(max-width:550px){#sw-carnets .sc-body{grid-template-columns:1fr;}#sw-carnets .sc-menu{padding:0 0 10px;}#sw-carnets h2{font-size:23px;}#sw-carnets .sc-tabs button{font-size:13px;}}
-/* SONGWON — édition du profil : capacités et aperçus */
-.sw-edit-abilities {grid-column:1/-1;min-width:0;border-top:1px solid var(--sw-edit-line);padding-top:14px;margin-top:8px;}
-.sw-edit-abilities h3 {font:500 18px/1.3 "Bricolage Grotesque",sans-serif;color:var(--sw-edit-ink);margin:0 0 12px;}
-.sw-edit-ability-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;}
-.sw-edit-account #ucp .sw-edit-ability-grid dl {min-width:0;text-align:center;border:1px solid var(--sw-edit-line);border-radius:8px 14px 8px 12px;padding:12px;background:var(--sw-edit-input);}
-.sw-edit-account #ucp .sw-edit-ability-grid select {width:100%;max-width:110px;}
-.sw-edit-account #ucp .sw-edit-adversity {margin-top:12px;padding:12px;border:1px solid var(--sw-edit-line);border-radius:8px 14px 8px 12px;}
-.sw-edit-account #ucp .sw-edit-adversity input {max-width:100px;}
-.sw-edit-staff-note {font-size:12px;color:var(--sw-edit-muted);margin:10px 0 0;}
-.sw-edit-image-preview {box-sizing:border-box;width:80px;height:80px;max-width:100%;aspect-ratio:1;display:grid;place-items:center;overflow:hidden;background:var(--sw-edit-input);border:1px solid var(--sw-edit-line);border-radius:8px 14px 8px 12px;margin:0 auto 8px;color:var(--sw-edit-muted);font-size:10px;text-align:center;line-height:1.2;}
-.sw-edit-image-preview img {width:100%;height:100%;object-fit:contain;}
-.sw-edit-image-preview [hidden] {display:none!important;}
-@media(max-width:600px){.sw-edit-ability-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 
-.sw-edit-account #ucp .sw-edit-ability-grid dl:last-child {border-bottom:1px solid var(--sw-edit-line);}
-
-/* Edition du profil — icones compactes */
-.sw-edit-image-layout {display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:center;}
-.sw-edit-image-layout .sw-edit-image-preview {width:64px;height:64px;margin:0;font-size:9px;}
-.sw-edit-image-controls {min-width:0;line-height:1.3;}
-.sw-edit-image-controls br {display:none;}
-.sw-edit-account #ucp .sw-edit-section-3 dl[data-sw-field^="image-"] .sw-edit-image-controls input[type=text],.sw-edit-account #ucp .sw-edit-section-3 .sw-edit-image-controls input[type=url] {display:block;margin:3px 0 6px;padding:5px 8px;}
-.sw-edit-image-controls .italic {display:block;margin-top:3px;}
-@media(min-width:801px) and (max-width:1050px){.sw-edit-account #ucp .sw-edit-section-3 dl[data-sw-field^="image-"]{grid-column:1/-1;}}
-
-
-/* SONGWON — Bibliothèque de codes, lot 1 (styles de texte) */
-.sw-sans {font-family:var(--font);}
-.sw-bricolage {font-family:"Bricolage Grotesque",Arial,sans-serif;}
-.sw-caveat {font-family:Caveat,cursive;}
-.sw-h1 {display:block;font:800 27px/1.2 "Bricolage Grotesque",sans-serif;text-transform:uppercase;padding-bottom:8px;border-bottom:2px solid transparent;border-image:var(--sw-frequency) 1;}
-.sw-h2 {display:block;font:700 22px/1.3 "Bricolage Grotesque",sans-serif;color:var(--accentClr);}
-.sw-h3 {display:block;font:600 18px/1.3 "Bricolage Grotesque",sans-serif;}
-.sw-h4 {display:block;font:600 14px/1.4 var(--font);text-transform:uppercase;letter-spacing:1px;color:var(--accentClr);}
-.sw-handtitle {display:block;font:500 25px/1.2 Caveat,cursive;}
-.sw-subtitle {display:block;font-size:var(--normal-size);font-style:italic;color:var(--contrastLight);}
-.sw-xs {font-size:var(--little-size);}
-.sw-sm {font-size:var(--normal-size);}
-.sw-md {font-size:var(--medium-size);}
-.sw-lg {font-size:var(--large-size);}
-.sw-xl {font-size:var(--title-size);}
-.sw-left {display:block;text-align:left;}
-.sw-center {display:block;text-align:center;}
-.sw-right {display:block;text-align:right;}
-.sw-justify {display:block;text-align:justify;}
-.sw-bold {font-weight:700;}
-.sw-italic {font-style:italic;}
-.sw-underline {text-decoration:underline;}
-.sw-strike {text-decoration:line-through;}
-.sw-upper {text-transform:uppercase;}
-.sw-spacing {letter-spacing:2px;}
-.sw-accent-text {color:var(--accentClr);font-weight:600;}
-.sw-muted {color:var(--contrastLight);}
-.sw-petrol-text {color:var(--sw-petrol);font-weight:600;}
-.sw-terra-text {color:var(--sw-terracotta);font-weight:600;}
-.sw-highlight {background:var(--neutralDarker);color:var(--contrast);padding:0 3px;border-radius:2px;}
-.sw-gradient-text {color:var(--accentClr);font-weight:700;}
-@supports (background-clip: text) { .sw-gradient-text {background:var(--sw-frequency);background-clip:text;color:transparent;} }
-
-/* SONGWON — Bibliothèque de codes, lot 2 (structure et mise en forme) */
-.sw-box,.sw-box-border,.sw-box-gradient,.sw-inner,.sw-box-soft,.sw-titlebar,.sw-titlebar-accent,.sw-titlebar-gradient,.sw-subbar,.sw-quote,.sw-note,.sw-warning,.sw-summary {box-sizing:border-box;min-width:0;overflow-wrap:anywhere;}
-.sw-box,.sw-box-border,.sw-box-gradient {padding:16px;border-radius:12px;background:var(--neutralDark);color:var(--contrast);}
-.sw-box-border {border:1px solid var(--sw-petrol);}
-.sw-box-gradient {border:2px solid transparent;background:linear-gradient(var(--neutralDark),var(--neutralDark)) padding-box,var(--sw-frequency) border-box;}
-.sw-inner {padding:12px;border-radius:8px;background:var(--neutral);color:var(--contrast);}
-.sw-box-soft,.sw-note {padding:12px;border-radius:8px;background:var(--neutralDarker);color:var(--contrast);}
-.sw-titlebar,.sw-titlebar-accent,.sw-titlebar-gradient {padding:10px 14px;border-radius:8px;font:700 18px/1.3 "Bricolage Grotesque",sans-serif;}
-.sw-titlebar {background:var(--neutralDark);color:var(--contrast);}
-.sw-titlebar-accent {background:#36565c;color:#eeebe4;}
-.sw-titlebar-gradient {background:var(--sw-frequency);color:#172326;text-align:center;}
-.sw-subbar {padding:6px 10px;border-radius:4px;background:var(--neutralDarker);color:var(--contrast);font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;}
-.sw-divider,.sw-line,.sw-dashed,.sw-divider-short {display:block;margin:12px 0;height:0;border:0;}
-.sw-divider {height:2px;background:var(--sw-frequency);}
-.sw-line {border-top:1px solid var(--sw-petrol);}
-.sw-dashed {border-top:1px dashed var(--sw-petrol);}
-.sw-divider-short {width:25%;margin:12px auto;height:2px;background:var(--sw-terracotta);}
-.sw-divider-text,.sw-divider-icon {display:flex;align-items:center;justify-content:center;gap:10px;margin:12px 0;color:var(--contrastLight);font-size:12px;}
-.sw-divider-text::before,.sw-divider-text::after,.sw-divider-icon::before,.sw-divider-icon::after {content:"";height:1px;background:var(--sw-petrol);flex:1;}
-.sw-divider-icon::before,.sw-divider-icon::after {flex:0 1 25%;}
-.sw-cols-2,.sw-cols-3,.sw-cols-4,.sw-cols-left,.sw-cols-right {display:grid;gap:10px;align-items:stretch;min-width:0;}
-.sw-cols-2 {grid-template-columns:repeat(2,minmax(0,1fr));}
-.sw-cols-3 {grid-template-columns:repeat(3,minmax(0,1fr));}
-.sw-cols-4 {grid-template-columns:repeat(4,minmax(0,1fr));}
-.sw-cols-left {grid-template-columns:minmax(0,1fr) minmax(0,2fr);}
-.sw-cols-right {grid-template-columns:minmax(0,2fr) minmax(0,1fr);}
-:is(.sw-cols-2,.sw-cols-3,.sw-cols-4,.sw-cols-left,.sw-cols-right)>* {min-width:0;overflow-wrap:anywhere;}
-:is(.sw-cols-2,.sw-cols-3,.sw-cols-4,.sw-cols-left,.sw-cols-right)>br {display:none;}
-@media(max-width:850px){.sw-cols-4,.sw-cols-3 {grid-template-columns:repeat(2,minmax(0,1fr));}}
-@media(max-width:600px){.sw-cols-2,.sw-cols-3,.sw-cols-4,.sw-cols-left,.sw-cols-right {grid-template-columns:minmax(0,1fr);}}
-.sw-quote {margin:10px 0;padding:8px 12px;border-left:3px solid var(--sw-terracotta);font-style:italic;}
-.sw-warning {padding:12px;border:1px solid var(--sw-terracotta);border-radius:8px;color:var(--contrast);}
-.sw-summary {padding:12px;border-radius:8px;background:var(--neutralDark);color:var(--contrast);}
-.sw-tag,.sw-tag-fill,.sw-tag-beige,.sw-tag-beige-fill,.sw-tag-ignorants,.sw-tag-ignorants-fill,.sw-tag-temoins,.sw-tag-temoins-fill,.sw-tag-inities,.sw-tag-inities-fill {display:inline-block;box-sizing:border-box;max-width:100%;overflow-wrap:anywhere;padding:3px 8px;margin:2px 2px 2px 0;border-radius:4px;font-size:12px;line-height:1.4;vertical-align:middle;border:1px solid transparent;}
-.sw-tag {border-color:#36565c;color:#36565c;}
-.sw-tag-fill {background:#36565c;border-color:#36565c;color:#ffffff;}
-[data-color-scheme="dark"] .sw-tag {border-color:#8db5b8;color:#8db5b8;}
-[data-color-scheme="dark"] .sw-tag-fill {background:#537b80;border-color:#537b80;color:#ffffff;}
-.sw-tag-beige {border-color:#665746;color:#665746;}
-.sw-tag-beige-fill {background:#c5b9a7;border-color:#c5b9a7;color:#172326;}
-[data-color-scheme="dark"] .sw-tag-beige {border-color:#dec9b3;color:#dec9b3;}
-[data-color-scheme="dark"] .sw-tag-beige-fill {background:#dec9b3;border-color:#dec9b3;color:#172326;}
-.sw-tag-ignorants {border-color:var(--sw-ignorants);color:var(--sw-ignorants);}
-.sw-tag-ignorants-fill {background:var(--sw-ignorants);border-color:var(--sw-ignorants);color:#ffffff;}
-[data-color-scheme="dark"] .sw-tag-ignorants {border-color:var(--sw-ignorants);color:var(--sw-ignorants);}
-[data-color-scheme="dark"] .sw-tag-ignorants-fill {background:var(--sw-ignorants);border-color:var(--sw-ignorants);color:#172326;}
-.sw-tag-temoins {border-color:var(--sw-temoins);color:var(--sw-temoins);}
-.sw-tag-temoins-fill {background:var(--sw-temoins);border-color:var(--sw-temoins);color:#ffffff;}
-[data-color-scheme="dark"] .sw-tag-temoins {border-color:var(--sw-temoins);color:var(--sw-temoins);}
-[data-color-scheme="dark"] .sw-tag-temoins-fill {background:var(--sw-temoins);border-color:var(--sw-temoins);color:#172326;}
-.sw-tag-inities {border-color:var(--sw-inities);color:var(--sw-inities);}
-.sw-tag-inities-fill {background:var(--sw-inities);border-color:var(--sw-inities);color:#ffffff;}
-[data-color-scheme="dark"] .sw-tag-inities {border-color:var(--sw-inities);color:var(--sw-inities);}
-[data-color-scheme="dark"] .sw-tag-inities-fill {background:var(--sw-inities);border-color:var(--sw-inities);color:#172326;}
-
-/* SONGWON - Conteneur commun des planches de test */
-.sw-lab {box-sizing:border-box;min-width:0;overflow-wrap:anywhere;color:var(--contrast);background:var(--neutral);padding:16px;border-radius:12px;}
-
-/* SONGWON - Contraste du laboratoire en mode jour */
-.sw-lab {background:#e2ddd4;}
-[data-color-scheme="dark"] .sw-lab {background:var(--neutral);}
-
-/* SONGWON — Lot 3 : RP et correspondances */
-.sw-rp {background:#f1ede6;color:var(--contrast);padding:16px;container-type:inline-size;}
-[data-color-scheme="dark"] .sw-rp {background:#293a3e;}
-.sw-rp-head {display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
-.sw-rp-head>br,.sw-rp-images>br,.sw-rp-meta>br {display:none;}
-.sw-rp-images {display:flex;gap:5px;flex:0 1 305px;max-width:100%;}
-.sw-rp-images img {display:block;width:150px;max-width:calc((100% - 5px)/2);height:auto;aspect-ratio:1;object-fit:cover;border-radius:6px;}
-.sw-rp-info {flex:1 1 260px;min-width:0;}
-.sw-rp-info .sw-h2 {margin:0 0 4px;line-height:1.15;}
-.sw-rp-meta {display:flex;align-items:center;flex-wrap:wrap;gap:3px 8px;font-size:12px;line-height:1.35;color:var(--contrastLight);}
-.sw-rp-meta>span {display:inline-flex;align-items:center;gap:3px;}
-.sw-rp-icon {display:inline-block;width:13px;height:13px;flex:none;background:currentColor;mask:var(--sw-rp-icon) center/contain no-repeat;-webkit-mask:var(--sw-rp-icon) center/contain no-repeat;}
-.sw-rp-tw {display:flex;align-items:center;gap:5px;margin-top:3px;font-size:12px;line-height:1.35;color:var(--sw-inities);}
-.sw-rp-tw details {min-width:0;}
-.sw-rp-tw summary {cursor:pointer;list-style:none;}
-.sw-rp-tw summary::-webkit-details-marker {display:none;}
-.sw-rp-tw details:not([open]) .sw-rp-tw-value {filter:blur(4px);user-select:none;}
-.sw-rp-tw details[open] .sw-rp-tw-value {filter:none;}
-.sw-rp-body {font:400 14px/1.65 var(--font);overflow-wrap:anywhere;}
-.sw-rp-body p {margin:0 0 12px;}
-.sw-letter,.sw-small-note {box-sizing:border-box;color:#49463e;background:#eee5d5;font-size:23px;line-height:1.35;padding:20px;max-width:100%;overflow-wrap:anywhere;}
-.sw-letter {max-width:700px;margin:0 auto;border-radius:3px;}
-.sw-small-note {background:#dfd0ad;max-width:280px;margin:0 auto;border-radius:3px;}
-[data-color-scheme="dark"] .sw-letter {background:#403a32;color:#eee5d5;}
-[data-color-scheme="dark"] .sw-small-note {background:#514635;color:#f0e2c4;}
-.sw-letter-date {font-size:19px;}
-.sw-rp-icon-calendar{--sw-rp-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%225%22%20width%3D%2218%22%20height%3D%2216%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M16%203v4M8%203v4M3%2010h18%22%2F%3E%3C%2Fsvg%3E");}
-.sw-rp-icon-pin{--sw-rp-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2010c0%205-8%2011-8%2011S4%2015%204%2010a8%208%200%201%201%2016%200Z%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2210%22%20r%3D%223%22%2F%3E%3C%2Fsvg%3E");}
-.sw-rp-icon-users{--sw-rp-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M16%2021v-2a4%204%200%200%200-4-4H6a4%204%200%200%200-4%204v2M22%2021v-2a4%204%200%200%200-3-3.87M16%203.13a4%204%200%200%201%200%207.75%22%2F%3E%3Ccircle%20cx%3D%229%22%20cy%3D%227%22%20r%3D%224%22%2F%3E%3C%2Fsvg%3E");}
-.sw-rp-icon-warning{--sw-rp-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10.3%203.9%202.5%2018a2%202%200%200%200%201.7%203h15.6a2%202%200%200%200%201.7-3L13.7%203.9a2%202%200%200%200-3.4%200Z%20M12%209v4M12%2017h.01%22%2F%3E%3C%2Fsvg%3E");}
-.sw-rp-icon-eye{--sw-rp-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2%2012s3.6-7%2010-7%2010%207%2010%207-3.6%207-10%207-10-7-10-7Z%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22%2F%3E%3C%2Fsvg%3E");}
-
-/* SONGWON — Fiches officielles V3 */
-.sw-sheet{border-radius:5px 12px 5px 10px;border:1px solid var(--sw-post-line);}
-.sw-sheet .sw-sheet-layout{grid-template-columns:260px minmax(0,1fr);gap:16px;align-items:start;}
-.sw-sheet .sw-sheet-portrait{position:relative;width:100%;aspect-ratio:400/620;overflow:hidden;border-radius:5px 12px 5px 10px;box-shadow:inset 0 0 0 1px var(--sw-post-line);}
-.sw-sheet .sw-character-front{position:absolute;inset:0;transition:opacity .25s ease;}
-.sw-sheet .sw-character-front img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit;}
-.sw-sheet .sw-character-flip{margin:0;position:absolute;inset:0;height:100%;}
-.sw-sheet .sw-character-flip summary{position:absolute;right:9px;bottom:9px;z-index:4;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#36565c;color:#fff;cursor:pointer;list-style:none;}
-.sw-sheet summary::-webkit-details-marker{display:none;}
-.sw-sheet .sw-character-back{box-sizing:border-box;overflow:auto;padding:12px 12px 42px!important;opacity:0;pointer-events:none;border-radius:inherit;}
-.sw-sheet .sw-character-flip[open] .sw-character-back{opacity:1;pointer-events:auto;}
-.sw-sheet .sw-sheet-portrait:has(details[open])>.sw-character-front{opacity:0;}
-.sw-sheet .sw-sheet-tabs{position:relative;height:403px;min-width:0;border:1px solid var(--sw-post-line);border-radius:5px 12px 5px 10px;background:var(--sw-post-sheet);overflow:hidden;}
-.sw-sheet .sw-sheet-tabs details>summary{position:absolute;top:0;width:calc(100% / 3);height:38px;display:grid;place-items:center;box-sizing:border-box;cursor:pointer;list-style:none;color:var(--contrast);border-bottom:1px solid var(--sw-post-line);font-weight:600;}
-.sw-sheet .sw-sheet-tabs details:first-of-type>summary{left:0;}
-.sw-sheet .sw-sheet-tabs details:nth-of-type(2)>summary{left:calc(100% / 3);}
-.sw-sheet .sw-sheet-tabs details:last-of-type>summary{right:0;}
-.sw-sheet .sw-sheet-tabs details[open]>summary{color:var(--accentClr);border-bottom:2px solid var(--accentClr);}
-.sw-sheet .sw-sheet-tabs details[open]>.sw-inner{position:absolute;inset:39px 0 0;overflow:auto;background:transparent;padding:14px;}
-.sw-sheet .sw-sheet-player{display:flex;align-items:flex-start;gap:12px;margin-top:12px;border-radius:5px 12px 5px 10px;}
-.sw-sheet .sw-sheet-player img{width:80px;height:80px;object-fit:cover;border-radius:5px 12px 5px 10px;flex:none;}
-.sw-sheet .sw-sheet-player>div{min-width:0;}
-@media(max-width:600px){.sw-sheet .sw-sheet-layout{grid-template-columns:minmax(0,1fr);}.sw-sheet .sw-sheet-portrait{max-width:260px;margin:auto;}.sw-sheet .sw-sheet-tabs{height:403px;}}
-
-/* SONGWON - Fiches officielles V4 : radar uniquement */
-.sw-sheet .sw-sheet-radar .sw-profile-radar{display:block;width:100%;max-width:360px;height:auto;margin:0 auto;overflow:visible;}
-
-/* SONGWON - Scenario : quatre onglets, sans modifier les presentations */
-.sw-sheet.sw-scenario .sw-sheet-tabs > details > summary{width:25%;right:auto;font-size:12px;}
-.sw-sheet.sw-scenario .sw-sheet-tabs > details:nth-of-type(1)>summary{left:0;}
-.sw-sheet.sw-scenario .sw-sheet-tabs > details:nth-of-type(2)>summary{left:25%;}
-.sw-sheet.sw-scenario .sw-sheet-tabs > details:nth-of-type(3)>summary{left:50%;}
-.sw-sheet.sw-scenario .sw-sheet-tabs > details:nth-of-type(4)>summary{left:75%;}
-
-/* SONGWON — Registre : bandeau HRP */
-.sw-register .sw-resident{flex-direction:column;gap:8px}
-.sw-register .sw-resident-main{display:flex;align-items:stretch;gap:12px;min-width:0}
-.sw-register .sw-resident-avatar{flex:0 0 27%;max-width:150px}
-.sw-register .sw-resident-footer{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:auto}
-.sw-register .sw-resident-visit{margin:0;padding:0;border:0;border-image:none}
-.sw-register .sw-resident-hrp{display:flex;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;background:var(--neutral);border:var(--border);border-radius:5px 12px 5px 8px;padding:7px 10px;font-size:12px;overflow-wrap:anywhere}
-.sw-register .sw-resident-hrp>div{min-width:0;max-width:100%}
-.sw-register .sw-resident-hrp b{color:var(--contrastLight)}
-@media(max-width:520px){.sw-register .sw-resident-avatar{flex-basis:30%}}
-
-/* SONGWON — Registre V2 : onglets et réservations */
-.sw-register-tabs{display:flex;gap:8px;margin:0 0 14px}.sw-register-tabs button{flex:1;padding:9px;border:var(--border);border-radius:5px 12px 5px 8px;background:var(--neutralDark);color:var(--textColor);cursor:pointer}.sw-register-tabs button[aria-pressed="true"]{background:var(--neutral);border-color:var(--sw-ignorants);color:var(--sw-ignorants);font-weight:700}.sw-register-check{padding:10px 12px;background:var(--neutralDark);border:var(--border);border-radius:5px 12px 5px 8px;margin:0 0 12px}.sw-reservation-list{display:grid;gap:8px}.sw-reservation-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--neutralDark);border:var(--border);border-radius:8px 20px 8px 14px;padding:12px}.sw-reservation-row>div{flex:1;min-width:120px}.sw-reservation-row strong{font:500 19px 'Bricolage Grotesque',sans-serif}.sw-reservation-row a{color:var(--sw-ignorants)}.sw-reservation-row small{flex-basis:100%;color:var(--sw-inities)}
+/* SONGWON — V62.8 : panneau élargi et espace communautaire */
+#sw-carnets{--sc-olive:#626c46;--sc-olive-selected:#dce1d2;}
+[data-color-scheme="dark"] #sw-carnets{--sc-olive:#c2cda2;--sc-olive-selected:#39483e;}
+#sw-carnets[data-space="community"]{--sc-accent:var(--sc-olive);--sc-warm:var(--sc-olive);--sc-selected:var(--sc-olive-selected);}
+#sw-carnets .sc-panel{width:min(1500px,84vw,calc(100vw - 24px));}
+#sw-carnets .sc-tabs{grid-template-columns:repeat(3,minmax(0,1fr));}
+#sw-carnets .sc-tabs button{min-width:0;overflow-wrap:anywhere;}
+#sw-carnets[data-space="community"] .sc-quick::before{content:'Les petites annonces de Songwon';}
+@media(max-width:800px){#sw-carnets .sc-panel{width:calc(100vw - 24px);}}
+@media(max-width:550px){#sw-carnets .sc-panel{inset:0;width:100%;border-radius:0;}#sw-carnets .sc-tabs{margin-inline:10px;gap:3px;}#sw-carnets .sc-tabs button{font-size:12px;}#sw-carnets .sc-tabs button small{font-size:10px;}#sw-carnets .sc-body{padding-inline:12px;}#sw-carnets .sc-menu button{min-width:0;overflow-wrap:anywhere;}}
