@@ -5224,3 +5224,6 @@ html[data-color-scheme="dark"] :is(#search_menu,.sw-search-form) input::placehol
 .sw-register .sw-resident-hrp>div{min-width:0;max-width:100%}
 .sw-register .sw-resident-hrp b{color:var(--contrastLight)}
 @media(max-width:520px){.sw-register .sw-resident-avatar{flex-basis:30%}}
+
+/* SONGWON — Registre V2 : onglets et réservations */
+.sw-register-tabs{display:flex;gap:8px;margin:0 0 14px}.sw-register-tabs button{flex:1;padding:9px;border:var(--border);border-radius:5px 12px 5px 8px;background:var(--neutralDark);color:var(--textColor);cursor:pointer}.sw-register-tabs button[aria-pressed="true"]{background:var(--neutral);border-color:var(--sw-ignorants);color:var(--sw-ignorants);font-weight:700}.sw-register-check{padding:10px 12px;background:var(--neutralDark);border:var(--border);border-radius:5px 12px 5px 8px;margin:0 0 12px}.sw-reservation-list{display:grid;gap:8px}.sw-reservation-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--neutralDark);border:var(--border);border-radius:8px 20px 8px 14px;padding:12px}.sw-reservation-row>div{flex:1;min-width:120px}.sw-reservation-row strong{font:500 19px 'Bricolage Grotesque',sans-serif}.sw-reservation-row a{color:var(--sw-ignorants)}.sw-reservation-row small{flex-basis:100%;color:var(--sw-inities)}
