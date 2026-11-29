@@ -5535,3 +5535,11 @@ html body #sw-carnets .sc-tracking .sc-note-info .sc-author-profile {display:inl
 
 /* V74.4.1 — statut des propositions */
 .sw-community-proposal.sw-proposal-closed.sw-proposal-link .sw-proposal-label::after{content:" · Retirée"}
+
+/* SONGWON — QEEL : couleurs des groupes */
+.sw-residents .sw-group-ignorant {--q-group:var(--sw-ignorants);}
+.sw-residents .sw-group-temoin {--q-group:var(--sw-temoins);}
+.sw-residents .sw-group-initie {--q-group:var(--sw-inities);}
+.sw-residents .sw-residents-group-card .sw-residents-group-name,
+.sw-residents .sw-residents-group-card .sw-residents-group-image,
+.sw-residents .sw-residents-group-card .sw-residents-group-image svg {color:var(--q-group,var(--q-accent));}
