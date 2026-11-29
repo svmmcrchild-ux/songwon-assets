@@ -5085,3 +5085,11 @@ html[data-color-scheme="dark"] :is(#search_menu,.sw-search-form) input::placehol
 #sw-carnets .sc-code-row .sc-note-entry{flex:1;border:0;}
 #sw-carnets .sc-code-copy{flex:none;color:var(--sc-accent);border-color:var(--sc-line);}
 #sw-carnets .sc-codes [data-usage]{color:var(--sc-muted);font-size:12px;}
+
+/* V64 — correctif ciblé : couleurs du formulaire de notes */
+html body #sw-carnets[data-space="private"] .sc-notes:not(.sc-codes) .sc-notes-form label > :is(input:not([type="checkbox"]), textarea) {
+  color: var(--sc-ink) !important;
+  -webkit-text-fill-color: var(--sc-ink) !important;
+  border-color: var(--sc-muted) !important;
+  background-color: var(--sc-bg) !important;
+}
