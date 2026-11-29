@@ -5297,7 +5297,7 @@ html body #sw-carnets[data-space="private"] .sc-notes:not(.sc-codes) .sc-notes-f
 /* V67.2 — Favoris et suivi RP */
 .sw-topic-page .sw-topic-watch { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
 .sw-topic-page .sw-topic-watch .sw-topic-favourite { float:none !important; margin:0 !important; }
-.sw-favourites-page tr:has(a.topictitle) .mobile-visible { display:none !important; }
+@media (min-width:801px) { .sw-favourites-page tr:has(a.topictitle) .mobile-visible { display:none !important; } }
 #sw-carnets .sc-tracking .sc-note-info small a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
 
 
@@ -5310,4 +5310,15 @@ html body #sw-carnets[data-space="private"] .sc-notes:not(.sc-codes) .sc-notes-f
     display: none !important;
   }
   html body form:has(input[name^="delete_favourite["]) tr:has(a.topictitle) > td.mobile-hidden { display: table-cell !important; }
+}
+
+/* V67.4 — Favoris : même grille native pour les en-têtes et les données. */
+@media (min-width:801px) {
+ html body form:has(input[name^="delete_favourite["]) table:has(a.topictitle) { display:table !important; width:100% !important; table-layout:auto !important; }
+ html body form:has(input[name^="delete_favourite["]) table:has(a.topictitle) > thead { display:table-header-group !important; }
+ html body form:has(input[name^="delete_favourite["]) table:has(a.topictitle) > tbody { display:table-row-group !important; }
+ html body form:has(input[name^="delete_favourite["]) table:has(a.topictitle) tr { display:table-row !important; }
+ html body form:has(input[name^="delete_favourite["]) table:has(a.topictitle) tr > :is(th,td):not(.mobile-visible) { float:none !important; position:static !important; width:auto !important; text-align:left !important; vertical-align:middle !important; }
+ html body form:has(input[name^="delete_favourite["]) table:has(a.topictitle) tr > :is(th,td).mobile-visible { display:none !important; }
+ html body form:has(input[name^="delete_favourite["]) table:has(a.topictitle) tr > th.mobile-hidden { display:table-cell !important; }
 }
