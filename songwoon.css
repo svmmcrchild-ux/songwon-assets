@@ -5077,3 +5077,11 @@ html[data-color-scheme="dark"] :is(#search_menu,.sw-search-form) input::placehol
 #sw-carnets .sc-notes label.sc-pin{display:flex;align-items:center;gap:8px;justify-content:flex-start;}
 #sw-carnets .sc-notes .sc-pin input[type=checkbox]{appearance:auto;width:16px!important;height:16px!important;min-width:0!important;flex:0 0 16px;margin:0!important;padding:0!important;accent-color:var(--sc-accent);}
 #sw-carnets .sc-notes input:focus-visible,#sw-carnets .sc-notes textarea:focus-visible{outline:2px solid var(--sc-accent);outline-offset:1px;}
+
+/* V64 — bibliothèque personnelle et harmonisation des champs */
+#sw-carnets .sc-notes input:not([type=checkbox]),#sw-carnets .sc-notes textarea,#sw-carnets .sc-codes select{border:1px solid var(--sc-muted)!important;color:var(--sc-ink)!important;background:var(--sc-bg)!important;box-sizing:border-box;font:inherit;border-radius:5px;padding:10px;width:100%;}
+#sw-carnets .sc-codes textarea{font-family:monospace!important;height:220px;}
+#sw-carnets .sc-code-row{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--sc-line);}
+#sw-carnets .sc-code-row .sc-note-entry{flex:1;border:0;}
+#sw-carnets .sc-code-copy{flex:none;color:var(--sc-accent);border-color:var(--sc-line);}
+#sw-carnets .sc-codes [data-usage]{color:var(--sc-muted);font-size:12px;}
