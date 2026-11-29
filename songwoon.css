@@ -5520,3 +5520,8 @@ html body #sw-carnets .sc-tracking .sc-note-info .sc-author-profile {display:inl
 #sw-carnets .sc-proposal-card .sc-proposal-text{white-space:pre-wrap;line-height:1.5;margin:8px 0;}
 #sw-carnets .sc-proposal-footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--sc-line);padding-top:7px;font-size:12px;}
 #sw-carnets[data-space="community"] .sc-content{scrollbar-width:thin;scrollbar-color:var(--sc-accent) transparent;}
+
+/* V74.3 — community shortcuts */
+.sc-community-action {display:inline-flex;align-items:center;justify-content:center;max-width:100%;white-space:normal;overflow-wrap:anywhere;margin:5px 0;padding:7px 10px;border:1px solid currentColor;border-radius:6px;background:transparent;color:inherit;font:inherit;font-size:12px;cursor:pointer;text-decoration:none;}
+.sc-community-action:hover {text-decoration:underline;}
+.sc-community-action:disabled {opacity:.65;cursor:wait;}
