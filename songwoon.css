@@ -5472,3 +5472,15 @@ html body #sw-carnets .sc-tracking .sc-note-info .sc-author-profile {display:inl
   .sw-community-proposal .sw-proposal-body { padding: 12px 14px; }
   .sw-community-proposal .sw-proposal-label { font-size: 20px; }
 }
+
+/* V74.1.1 — propositions compactes */
+.sw-community-proposal { margin: 8px auto; }
+.sw-community-proposal .sw-proposal-header { padding: 8px 14px; }
+.sw-community-proposal .sw-proposal-kicker { display: none; }
+.sw-community-proposal .sw-proposal-label { font-size: 16px; margin: 0; }
+.sw-community-proposal .sw-proposal-body { padding: 12px 14px; }
+.sw-community-proposal .sw-proposal-title { font-size: 18px; margin: 0 0 5px !important; }
+.sw-community-proposal .sw-proposal-meta { padding: 5px 0 8px; align-items: center; justify-content: flex-start; }
+.sw-community-proposal .sw-proposal-content { padding-top: 8px; }
+.sw-community-proposal .sw-proposal-types { display: flex; flex-wrap: wrap; gap: 5px; }
+.sw-community-proposal .sw-proposal-types .sw-proposal-type { display: inline-block; border: 1px solid var(--sw-proposal-accent); border-radius: 5px; padding: 1px 7px; font-size: 12px; line-height: 1.5; }
