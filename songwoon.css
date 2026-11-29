@@ -5408,3 +5408,8 @@ html body #sw-carnets .sc-tracking .sc-note-info .sc-author-profile {display:inl
 .sw-public-carnet .sw-pc-letter,.sw-public-carnet .sw-pc-search footer{border-top:1px solid var(--neutralDarker);padding-top:8px;margin-top:8px}
 .sw-public-carnet .sw-pc-entry-icon{width:16px!important;height:16px!important;vertical-align:middle;margin-right:6px;color:var(--pc-accent)}
 @media(max-width:760px){#sw-pc-generator .sg-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}#sw-pc-generator .sg-entry-grid{grid-template-columns:1fr}.sw-public-carnet .sw-pc-pics img{width:48px;height:48px}}
+
+/* V71.7 - compatible HTML */
+.sw-public-carnet.sw-pc-ready .sw-pc-section-label{display:none}
+.sw-public-carnet .sw-pc-time{color:var(--pc-accent);font-weight:600}
+.sw-public-carnet .sw-pc-search-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;border-top:1px solid var(--neutralDarker);padding-top:8px;margin-top:8px}
