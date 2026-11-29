@@ -5525,3 +5525,10 @@ html body #sw-carnets .sc-tracking .sc-note-info .sc-author-profile {display:inl
 .sc-community-action {display:inline-flex;align-items:center;justify-content:center;max-width:100%;white-space:normal;overflow-wrap:anywhere;margin:5px 0;padding:7px 10px;border:1px solid currentColor;border-radius:6px;background:transparent;color:inherit;font:inherit;font-size:12px;cursor:pointer;text-decoration:none;}
 .sc-community-action:hover {text-decoration:underline;}
 .sc-community-action:disabled {opacity:.65;cursor:wait;}
+
+/* V74.4 */
+.sw-community-proposal.sw-proposal-closed .sw-proposal-label::after{content:" · Fermée";opacity:.85}
+#sw-carnets .sc-community-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}
+#sw-carnets .sc-community-stats button{display:grid;gap:6px;text-align:left;padding:12px;border:1px solid var(--sc-line);border-radius:8px;background:transparent;color:inherit;cursor:pointer;overflow-wrap:anywhere}
+#sw-carnets .sc-community-stats strong{font-size:24px}
+#sw-carnets .sc-overview-entry{display:grid;gap:4px;text-decoration:none;color:inherit;margin:8px 0;overflow-wrap:anywhere}
