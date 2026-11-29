@@ -5322,3 +5322,9 @@ html body #sw-carnets[data-space="private"] .sc-notes:not(.sc-codes) .sc-notes-f
  html body form:has(input[name^="delete_favourite["]) table:has(a.topictitle) tr > :is(th,td).mobile-visible { display:none !important; }
  html body form:has(input[name^="delete_favourite["]) table:has(a.topictitle) tr > th.mobile-hidden { display:table-cell !important; }
 }
+
+/* V67.5 — alignement des en-têtes et accès profil sans lien Wombat */
+@media (min-width:801px) {
+ html body form:has(input[name^="delete_favourite["]) table:has(a.topictitle) tr:has(> th:nth-child(8)):not(:has(> th:nth-child(9))) > th:first-child {display:none!important;}
+}
+html body #sw-carnets .sc-tracking .sc-note-info .sc-author-profile {display:inline!important;padding:0!important;margin:0!important;border:0!important;background:transparent!important;color:inherit!important;font:inherit!important;font-weight:700!important;text-decoration:underline;text-underline-offset:2px;cursor:pointer;}
