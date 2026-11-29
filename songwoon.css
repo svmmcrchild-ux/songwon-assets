@@ -5293,3 +5293,9 @@ html body #sw-carnets[data-space="private"] .sc-notes:not(.sc-codes) .sc-notes-f
   border-color: var(--sc-muted) !important;
   background-color: var(--sc-bg) !important;
 }
+
+/* V67.2 — Favoris et suivi RP */
+.sw-topic-page .sw-topic-watch { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+.sw-topic-page .sw-topic-watch .sw-topic-favourite { float:none !important; margin:0 !important; }
+.sw-favourites-page tr:has(a.topictitle) .mobile-visible { display:none !important; }
+#sw-carnets .sc-tracking .sc-note-info small a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
