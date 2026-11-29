@@ -5299,3 +5299,15 @@ html body #sw-carnets[data-space="private"] .sc-notes:not(.sc-codes) .sc-notes-f
 .sw-topic-page .sw-topic-watch .sw-topic-favourite { float:none !important; margin:0 !important; }
 .sw-favourites-page tr:has(a.topictitle) .mobile-visible { display:none !important; }
 #sw-carnets .sc-tracking .sc-note-info small a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+
+
+/* V67.3 - Favoris : masquer la cellule mobile dupliquee sur ordinateur. */
+@media (min-width: 801px) {
+  html body form:has(input[name^="delete_favourite["]) tr:has(a.topictitle) > :is(td,th).mobile-visible,
+  html body form:has(input[name^="delete_favourite["]) tr:has(a.topictitle) > td:has(.mobile-visible a.topictitle):not(:has(.mobile-hidden)),
+  html body form:has(input[name^="delete_favourite["]) tr:has(a.topictitle) > td:has(a.topictitle.mobile-visible):not(:has(.mobile-hidden)),
+  html body form:has(input[name^="delete_favourite["]) tr:has(a.topictitle) > td:has(.mobile-visible):not(:has(.mobile-hidden)):not(.mobile-hidden) {
+    display: none !important;
+  }
+  html body form:has(input[name^="delete_favourite["]) tr:has(a.topictitle) > td.mobile-hidden { display: table-cell !important; }
+}
