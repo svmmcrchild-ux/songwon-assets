@@ -5543,3 +5543,9 @@ html body #sw-carnets .sc-tracking .sc-note-info .sc-author-profile {display:inl
 .sw-residents .sw-residents-group-card .sw-residents-group-name,
 .sw-residents .sw-residents-group-card .sw-residents-group-image,
 .sw-residents .sw-residents-group-card .sw-residents-group-image svg {color:var(--q-group,var(--q-accent));}
+
+/* V76 — Crédits graphiques */
+.sw-graphic-credits{margin:18px 0 0;padding:12px 8px 0;text-align:center;font-size:11px;line-height:1.6;overflow-wrap:anywhere;position:relative;}
+.sw-graphic-credits::before{content:"";display:block;height:1px;width:100%;margin:0 0 10px;background:linear-gradient(90deg,var(--sw-ignorants),var(--sw-inities));}
+.sw-graphic-credits>span{display:block;font-size:10px;letter-spacing:1px;text-transform:uppercase;font-weight:600;}
+.sw-graphic-credits .sw-credit-value{font-size:11px;}
