@@ -3697,6 +3697,7 @@ body:has(.sw-home) #page-header:has(.songwon-header) {
   text-align: center;
 }
 .sw-character-flip { position: relative; width: 100%; aspect-ratio: 400/620; margin: 0 auto 14px; cursor: pointer; border-radius: 8px; outline-offset: 3px; }
+.post_profile.sw-character .sw-character-flip { border-radius: 5px 12px 5px 10px; box-shadow: 0 0 0 1px var(--sw-post-line); overflow: hidden; }
 .sw-character-flip:focus-visible { outline: 2px solid var(--accentClr); }
 /* Carte recto-verso : dimensions communes, habillage distinct. */
 .post.post_row .sw-character-front.post_avatar,
@@ -3716,7 +3717,7 @@ body:has(.sw-home) #page-header:has(.songwon-header) {
   max-width: none !important;
   padding: 0 !important;
   border: 0 !important;
-  border-radius: 0;
+  border-radius: inherit;
   background: transparent !important;
   box-shadow: none !important;
 }
@@ -3728,7 +3729,7 @@ body:has(.sw-home) #page-header:has(.songwon-header) {
   aspect-ratio: 400 / 620;
   object-fit: contain;
   border: 0 !important;
-  border-radius: 0;
+  border-radius: inherit;
   box-shadow: none !important;
 }
 
@@ -4379,7 +4380,7 @@ body:has(.sw-home) #page-header:has(.songwon-header) {
 body:has(.sw-topic-page) .songwon-header-subtitle { display:none !important; }
 .sw-topic-page .sw-viewtopic-header .sw-vf-title { text-align:center; }
 .sw-topic-page .sw-viewtopic-header .sw-vf-header::after { content:""; display:block; height:1px; margin-top:10px; background:var(--sw-frequency); }
-.sw-topic-page .sw-character-flip .sw-character-front, .sw-topic-page .sw-character-flip .sw-character-front img { border-radius:5px 12px 5px 10px; }
+.sw-topic-page .post_profile.sw-character .sw-character-back { border-radius: inherit; }
 .sw-topic-page .sw-character-warnings { background:var(--sw-qeel-paper); }
 .sw-topic-page .sw-topic-actions { display:flex; flex-wrap:wrap; gap:8px; }
 .sw-topic-page .sw-new-topic, .sw-topic-page .links_bar .buttons { font:600 16px/1.1 "Bricolage Grotesque", Arial, sans-serif !important; }
