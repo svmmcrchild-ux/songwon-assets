@@ -5550,3 +5550,36 @@ html body #sw-carnets .sc-tracking .sc-note-info .sc-author-profile {display:inl
 .sw-graphic-credits::before{content:"";display:block;height:1px;width:100%;margin:0 0 10px;background:linear-gradient(90deg,var(--sw-ignorants),var(--sw-inities));}
 .sw-graphic-credits>span{display:block;font-size:10px;letter-spacing:1px;text-transform:uppercase;font-weight:600;}
 .sw-graphic-credits .sw-credit-value{font-size:11px;}
+
+
+/* V77 — Navigation des invités uniquement */
+@media (min-width: 700px) {
+  #page-header .songwon-navigation .navbar:has(a.mainmenu[href^="/register"]):not(:has(a[href*="logout"])) > li > :is(a.mainmenu[href^="/register"], span:has(> a.mainmenu[href^="/register"])),
+  #page-header .songwon-navigation .navbar:has(a.mainmenu[href^="/register"]):not(:has(a[href*="logout"])) > li > :is(a.mainmenu[href^="/login"], span:has(> a.mainmenu[href^="/login"])) {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #page-header .songwon-navigation .navbar:has(a.mainmenu[href^="/register"]):not(:has(a[href*="logout"])) > li > :is(a.mainmenu[href^="/login"], span:has(> a.mainmenu[href^="/login"])) {
+    right: var(--sw-frame-side, 45px);
+    width: 90px;
+  }
+  #page-header .songwon-navigation .navbar:has(a.mainmenu[href^="/register"]):not(:has(a[href*="logout"])) > li > :is(a.mainmenu[href^="/register"], span:has(> a.mainmenu[href^="/register"])) {
+    right: calc(var(--sw-frame-side, 45px) + 98px);
+    width: 116px;
+  }
+  #page-header .songwon-navigation .navbar:not(:has(a[href*="logout"])) a.mainmenu[href^="/register"] {
+    background: #41676c;
+    color: #fff !important;
+    border-radius: 5px;
+    padding: 7px 10px;
+    box-sizing: border-box;
+    text-align: center;
+  }
+  #page-header .songwon-navigation .navbar:not(:has(a[href*="logout"])) a.mainmenu[href^="/register"]:hover { background: #36565c; }
+  [data-color-scheme="dark"] #page-header .songwon-navigation .navbar:not(:has(a[href*="logout"])) a.mainmenu[href^="/register"] { background: #537b80; color: #fff !important; }
+}
