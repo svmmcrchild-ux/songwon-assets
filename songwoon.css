@@ -5607,3 +5607,9 @@ html body #sw-carnets .sc-tracking .sc-note-info .sc-author-profile {display:inl
 .sw-admin-card .sw-admin-tag{border:1px solid var(--sw-admin-edge);border-radius:5px;padding:1px 7px;color:var(--sw-admin-ink);font-weight:600;}
 .sw-admin-card .sw-admin-content{border-top:1px solid var(--neutralDarker);margin-top:8px;padding-top:8px;}
 .sw-admin-card > br,.sw-admin-body > br,.sw-admin-meta > br{display:none;}
+
+/* V79 - partenariat f9 uniquement */
+.sw-admin-card.sw-admin-partner .sw-admin-partner-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:12px;}
+.sw-admin-card.sw-admin-partner .sw-admin-partner-links img{display:block;width:100px;height:35px;object-fit:contain;}
+.sw-admin-card.sw-admin-partner .sw-admin-partner-links a:last-child{border:1px solid var(--sw-admin-edge);border-radius:5px;padding:5px 9px;color:var(--sw-admin-ink);}
+.sw-admin-card.sw-admin-partner .sw-admin-meta a{color:var(--sw-admin-ink);text-decoration:underline;}
