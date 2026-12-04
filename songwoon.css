@@ -5761,3 +5761,12 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
   color:transparent!important;-webkit-text-fill-color:transparent!important;
  }
 }
+
+
+/* V81.3 - Alignement vertical du fil d'Ariane */
+.sw-viewforum .sw-vf-breadcrumb a,
+.sw-viewforum .sw-vf-breadcrumb .sw-breadcrumb-separator,
+.sw-topic-page .sw-vf-breadcrumb a,
+.sw-topic-page .sw-vf-breadcrumb .sw-breadcrumb-separator {
+  vertical-align: middle;
+}
