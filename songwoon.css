@@ -5743,3 +5743,21 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 .sw-topic-page .sw-character-heading .post_pseudo[data-sw-narrative-name="staff"], .sw-profile .sw-profile-name[data-sw-narrative-name="staff"] {background-image:var(--sw-name-gradient);background-clip:text;-webkit-background-clip:text;color:transparent!important;}
 .sw-topic-page .sw-character-heading .post_pseudo[data-sw-narrative-name="staff"] *, .sw-profile .sw-profile-name[data-sw-narrative-name="staff"] * {color:transparent!important;background:none!important;}
 }
+
+/* V81.2 — dégradé réservé aux pseudos des comptes de gestion */
+:is(.post_profile.sw-character .post_pseudo,.sw-profile .sw-profile-name)[data-sw-narrative-name="staff"] {
+ --sw-staff-gradient:linear-gradient(110deg,#3d6267,#756659,#984f42);
+ color:#756659!important;
+}
+[data-color-scheme="dark"] :is(.post_profile.sw-character .post_pseudo,.sw-profile .sw-profile-name)[data-sw-narrative-name="staff"] {
+ --sw-staff-gradient:linear-gradient(110deg,#8db5b8,#c0b1a1,#d28e7d);
+ color:#c0b1a1!important;
+}
+@supports (background-clip:text) or (-webkit-background-clip:text) {
+ :is(.post_profile.sw-character .post_pseudo,.sw-profile .sw-profile-name)[data-sw-narrative-name="staff"],
+ :is(.post_profile.sw-character .post_pseudo,.sw-profile .sw-profile-name)[data-sw-narrative-name="staff"] :is(a,span,strong,b) {
+  background-image:var(--sw-staff-gradient)!important;
+  background-clip:text!important;-webkit-background-clip:text!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+ }
+}
