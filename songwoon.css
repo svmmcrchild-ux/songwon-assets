@@ -5690,3 +5690,41 @@ html body #sw-carnets .sc-tracking .sc-note-info .sc-author-profile {display:inl
 :root:not([data-color-scheme="dark"]) .sw-doc-ready:not([data-color-scheme="dark"] *) .sw-document-reader .sw-note {
   background:#ded9d0;
 }
+
+/* V81 — Rangs narratifs : habillage uniquement, texte natif conservé */
+.post.post_row .sw-character-rank[data-sw-narrative-rank],
+.sw-profile .sw-profile-group[data-sw-narrative-rank] {
+ display:block; font-size:0!important; letter-spacing:0; background:none!important;
+ color:var(--sw-rank-color)!important; line-height:1.4;
+}
+.sw-profile-group[data-sw-narrative-rank] *, .sw-character-rank[data-sw-narrative-rank] * {display:none!important;}
+.post.post_row .sw-character-rank[data-sw-narrative-rank]::before {content:none;display:none;}
+.post.post_row .sw-character-rank[data-sw-narrative-rank]::after,
+.sw-profile .sw-profile-group[data-sw-narrative-rank]::after {
+ display:inline; font:italic 500 14px/1.4 "Bricolage Grotesque",Arial,sans-serif;
+ letter-spacing:0; text-transform:none; color:var(--sw-rank-color); background:none;
+ height:auto; max-width:none; min-width:0;
+}
+[data-sw-narrative-rank="ignorants"] {--sw-rank-color:#3d6267;}
+[data-sw-narrative-rank="temoins"] {--sw-rank-color:#756659;}
+[data-sw-narrative-rank="inities"] {--sw-rank-color:#984f42;}
+[data-sw-narrative-rank="staff"] {--sw-rank-color:#756659;}
+html[data-color-scheme="dark"] [data-sw-narrative-rank="ignorants"] {--sw-rank-color:#8db5b8;}
+html[data-color-scheme="dark"] [data-sw-narrative-rank="temoins"] {--sw-rank-color:#c0b1a1;}
+html[data-color-scheme="dark"] [data-sw-narrative-rank="inities"] {--sw-rank-color:#d28e7d;}
+html[data-color-scheme="dark"] [data-sw-narrative-rank="staff"] {--sw-rank-color:#c0b1a1;}
+.post.post_row .sw-character-rank[data-sw-narrative-rank="ignorants"]::after, .sw-profile .sw-profile-group[data-sw-narrative-rank="ignorants"]::after {content:"beneath familiar skies";}
+.post.post_row .sw-character-rank[data-sw-narrative-rank="temoins"]::after, .sw-profile .sw-profile-group[data-sw-narrative-rank="temoins"]::after {content:"when the lights flicker";}
+.post.post_row .sw-character-rank[data-sw-narrative-rank="inities"]::after, .sw-profile .sw-profile-group[data-sw-narrative-rank="inities"]::after {content:"in the dark's whispers";}
+.post.post_row .sw-character-rank[data-sw-narrative-rank="staff"]::after, .sw-profile .sw-profile-group[data-sw-narrative-rank="staff"]::after {content:"woven into the silence";}
+@supports (background-clip:text) or (-webkit-background-clip:text) {
+.post.post_row .sw-character-rank[data-sw-narrative-rank="staff"]::after,
+.sw-profile .sw-profile-group[data-sw-narrative-rank="staff"]::after {
+ background-image:linear-gradient(110deg,#3d6267,#756659,#984f42);background-clip:text;-webkit-background-clip:text;color:transparent;
+}
+html[data-color-scheme="dark"] .post.post_row .sw-character-rank[data-sw-narrative-rank="staff"]::after,
+html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-rank="staff"]::after {background-image:linear-gradient(110deg,#8db5b8,#c0b1a1,#d28e7d);}
+}
+.sw-resident[data-group="ignorants"] .sw-resident-name * {color:var(--sw-ignorants)!important;}
+.sw-resident[data-group="temoins"] .sw-resident-name * {color:var(--sw-temoins)!important;}
+.sw-resident[data-group="inities"] .sw-resident-name * {color:var(--sw-inities)!important;}
