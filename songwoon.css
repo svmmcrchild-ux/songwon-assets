@@ -5770,3 +5770,28 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 .sw-topic-page .sw-vf-breadcrumb .sw-breadcrumb-separator {
   vertical-align: middle;
 }
+
+
+/* V82 — Documentation interactive adaptative */
+.sw-doc-ready .sw-document-reader {
+  height:auto;
+  max-height:var(--sw-doc-height);
+}
+.sw-doc-ready .sw-document-subnav {
+  margin:0 0 10px 12px;
+  padding:0 0 0 9px;
+  border-left:1px solid var(--doc-muted);
+}
+.sw-doc-ready .sw-document-nav .sw-document-subnav-link {
+  display:block;
+  background:transparent;
+  color:var(--doc-ink);
+  font-size:12px;
+  font-weight:400;
+  padding:6px 7px;
+  margin:2px 0;
+}
+.sw-doc-ready .sw-document-nav .sw-document-subnav-link:hover {
+  background:var(--doc-item);
+  border-color:transparent;
+}
