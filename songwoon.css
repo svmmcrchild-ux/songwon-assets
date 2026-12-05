@@ -5819,3 +5819,37 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 .sw-pa-icon[data-icon="dices"] { --pa-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%2212%22%20height%3D%2212%22%20rx%3D%222%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%2212%22%20height%3D%2212%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M6%206h.01M10%2010h.01M14%2014h.01M18%2018h.01%22%2F%3E%3C%2Fsvg%3E"); }
 .sw-pa-icon[data-icon="contact"] { --pa-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%223%22%20y%3D%223%22%20width%3D%2218%22%20height%3D%2218%22%20rx%3D%222%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%229%22%20r%3D%223%22%2F%3E%3Cpath%20d%3D%22M6%2018a6%206%200%200%201%2012%200%22%2F%3E%3C%2Fsvg%3E"); }
 .sw-pa-icon[data-icon="user-round-plus"] { --pa-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%229%22%20cy%3D%228%22%20r%3D%224%22%2F%3E%3Cpath%20d%3D%22M2%2021a7%207%200%200%201%2014%200M19%208v6M16%2011h6%22%2F%3E%3C%2Fsvg%3E"); }
+
+
+/* V7.6.1 — Les caprices du hasard : structure et navigation */
+#sw-jeu-interface > button[aria-controls="sw-jeu-panneau"] {
+  display:inline-flex; align-items:center; justify-content:center; gap:9px;
+  padding:10px 18px; border:1px solid var(--neutralDarker); border-radius:7px;
+  background:var(--sw-frequency-surface); color:var(--contrast);
+  font:600 15px/1.3 "Bricolage Grotesque",Arial,sans-serif; cursor:pointer;
+}
+#sw-jeu-interface > button[aria-controls="sw-jeu-panneau"] svg {width:19px;height:19px;flex-shrink:0;}
+#sw-jeu-interface > button[aria-expanded="true"] {border-color:var(--accentClr);}
+#sw-jeu-interface #sw-jeu-panneau {
+  box-sizing:border-box; padding:20px; border:1px solid var(--neutralDarker);
+  border-radius:10px; background:var(--neutral); box-shadow:var(--sw-soft-shadow);
+}
+#sw-jeu-panneau[hidden], #sw-jeu-panneau [data-sw-jeu-page][hidden] {display:none!important;}
+#sw-jeu-panneau > .sw-h3 {
+  margin:0; padding:0 0 14px; border-bottom:2px solid transparent;
+  border-image:var(--sw-frequency) 1; background:none;
+  color:var(--accentClr)!important; font:600 25px/1.2 "Bricolage Grotesque",Arial,sans-serif;
+}
+#sw-jeu-panneau > [role="group"] {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+#sw-jeu-panneau [data-sw-jeu-tab] {
+  min-width:0; padding:10px 6px; border:0; border-bottom:2px solid transparent;
+  border-radius:0; background:transparent; color:var(--contrastLight);
+  font:500 15px/1.3 "Bricolage Grotesque",Arial,sans-serif; white-space:normal; cursor:pointer;
+}
+#sw-jeu-panneau [data-sw-jeu-tab][aria-pressed="true"] {
+  color:var(--accentClr); border-bottom-color:var(--accentClr); background:var(--neutralDark);
+}
+#sw-jeu-interface > button:hover, #sw-jeu-panneau [data-sw-jeu-tab]:hover {border-color:var(--accentClr);}
+#sw-jeu-interface > button:focus-visible, #sw-jeu-panneau [data-sw-jeu-tab]:focus-visible {outline:2px solid var(--accentClr);outline-offset:3px;}
+#sw-jeu-panneau [data-sw-jeu-page] > .sw-h4 {font:600 18px/1.3 "Bricolage Grotesque",Arial,sans-serif;color:var(--accentClr);margin:16px 0 8px;}
+@media(max-width:550px){#sw-jeu-interface #sw-jeu-panneau{padding:12px;}#sw-jeu-panneau > .sw-h3{font-size:21px;}#sw-jeu-panneau [data-sw-jeu-tab]{font-size:13px;}}
