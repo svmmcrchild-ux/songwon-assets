@@ -5874,3 +5874,27 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 #sw-jeu-panneau [data-narr-cartes] > button:nth-child(3) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2210%22%2F%3E%3Cpath%20d%3D%22m16%208-2%206-6%202%202-6Z%22%2F%3E%3C%2Fsvg%3E");}
 #sw-jeu-panneau [data-narr-cartes] > button:nth-child(4) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2012a9%209%200%201%200%203-7M3%204v8h8m1-5v5l4%202%22%2F%3E%3C%2Fsvg%3E");}
 #sw-jeu-panneau [data-narr-cartes] > button:nth-child(5) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2015a9%209%200%200%201-11-11%209%209%200%201%200%2011%2011Z%22%2F%3E%3Cpath%20d%3D%22M18%203v4m-2-2h4%22%2F%3E%3C%2Fsvg%3E");}
+
+/* V7.6.4 — Caprices du hasard : compactage, sans modification du moteur */
+#sw-jeu-interface #sw-jeu-panneau{padding:14px 20px!important;box-sizing:border-box;max-height:calc(100vh - 55px - var(--sw-frame-bottom,35px) - 24px);max-height:calc(100dvh - 55px - var(--sw-frame-bottom,35px) - 24px);overflow-y:auto;scrollbar-width:thin;}
+#sw-jeu-panneau .sj-header{padding-bottom:8px;}
+#sw-jeu-panneau .sj-kicker{margin:3px 0;}
+#sw-jeu-panneau .sj-subtitle{line-height:1.15;}
+#sw-jeu-panneau .sj-intro{margin:3px 0 6px;}
+#sw-jeu-interface #sw-jeu-panneau > [role="group"]{margin:4px 0!important;}
+#sw-jeu-interface #sw-jeu-panneau button[data-sw-jeu-tab]{padding:6px 4px!important;}
+#sw-jeu-panneau [data-jeu-solde]{margin:3px 0!important;padding:0 0 5px;}
+#sw-jeu-panneau :is([data-jeu-cartes],[data-narr-cartes]){margin:5px 0!important;}
+#sw-jeu-interface #sw-jeu-panneau [data-jeu-cartes] > button{padding:8px 10px!important;gap:3px!important;}
+#sw-jeu-panneau .sj-fields{margin:8px 0;gap:10px;}
+#sw-jeu-panneau .sj-fields input{padding:7px!important;}
+#sw-jeu-interface #sw-jeu-panneau :is([data-jeu-lancer],[data-narr-lancer]){padding:8px!important;}
+#sw-jeu-interface #sw-jeu-panneau .sw-box-border{padding:8px 0!important;}
+#sw-jeu-panneau .sj-situation{margin:5px 0;}
+#sw-jeu-interface #sw-jeu-panneau [data-narr-cartes]{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:6px 10px!important;}
+#sw-jeu-interface #sw-jeu-panneau [data-narr-cartes] > button{grid-column:span 2;min-width:0;align-items:flex-start;gap:8px!important;padding:8px!important;border-radius:5px!important;}
+#sw-jeu-interface #sw-jeu-panneau [data-narr-cartes] > button:nth-child(n+4){grid-column:span 3;}
+#sw-jeu-panneau [data-narr-cartes] > button::after{flex:none;align-self:center;}
+#sw-jeu-panneau .sj-family-text div{line-height:1.35;}
+@media(max-width:850px){#sw-jeu-interface #sw-jeu-panneau [data-narr-cartes]{grid-template-columns:repeat(2,minmax(0,1fr))!important;}#sw-jeu-interface #sw-jeu-panneau [data-narr-cartes] > button:nth-child(n){grid-column:span 1;}#sw-jeu-interface #sw-jeu-panneau [data-narr-cartes] > button:last-child{grid-column:1/-1;}}
+@media(max-width:480px){#sw-jeu-interface #sw-jeu-panneau{padding:10px!important;}#sw-jeu-interface #sw-jeu-panneau [data-narr-cartes]{grid-template-columns:1fr!important;}#sw-jeu-interface #sw-jeu-panneau [data-narr-cartes] > button:nth-child(n){grid-column:1/-1;}}
