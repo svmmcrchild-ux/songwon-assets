@@ -5821,35 +5821,56 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 .sw-pa-icon[data-icon="user-round-plus"] { --pa-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%229%22%20cy%3D%228%22%20r%3D%224%22%2F%3E%3Cpath%20d%3D%22M2%2021a7%207%200%200%201%2014%200M19%208v6M16%2011h6%22%2F%3E%3C%2Fsvg%3E"); }
 
 
-/* V7.6.1 — Les caprices du hasard : structure et navigation */
-#sw-jeu-interface > button[aria-controls="sw-jeu-panneau"] {
-  display:inline-flex; align-items:center; justify-content:center; gap:9px;
-  padding:10px 18px; border:1px solid var(--neutralDarker); border-radius:7px;
-  background:var(--sw-frequency-surface); color:var(--contrast);
-  font:600 15px/1.3 "Bricolage Grotesque",Arial,sans-serif; cursor:pointer;
-}
-#sw-jeu-interface > button[aria-controls="sw-jeu-panneau"] svg {width:19px;height:19px;flex-shrink:0;}
-#sw-jeu-interface > button[aria-expanded="true"] {border-color:var(--accentClr);}
-#sw-jeu-interface #sw-jeu-panneau {
-  box-sizing:border-box; padding:20px; border:1px solid var(--neutralDarker);
-  border-radius:10px; background:var(--neutral); box-shadow:var(--sw-soft-shadow);
-}
-#sw-jeu-panneau[hidden], #sw-jeu-panneau [data-sw-jeu-page][hidden] {display:none!important;}
-#sw-jeu-panneau > .sw-h3 {
-  margin:0; padding:0 0 14px; border-bottom:2px solid transparent;
-  border-image:var(--sw-frequency) 1; background:none;
-  color:var(--accentClr)!important; font:600 25px/1.2 "Bricolage Grotesque",Arial,sans-serif;
-}
-#sw-jeu-panneau > [role="group"] {display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
-#sw-jeu-panneau [data-sw-jeu-tab] {
-  min-width:0; padding:10px 6px; border:0; border-bottom:2px solid transparent;
-  border-radius:0; background:transparent; color:var(--contrastLight);
-  font:500 15px/1.3 "Bricolage Grotesque",Arial,sans-serif; white-space:normal; cursor:pointer;
-}
-#sw-jeu-panneau [data-sw-jeu-tab][aria-pressed="true"] {
-  color:var(--accentClr); border-bottom-color:var(--accentClr); background:var(--neutralDark);
-}
-#sw-jeu-interface > button:hover, #sw-jeu-panneau [data-sw-jeu-tab]:hover {border-color:var(--accentClr);}
-#sw-jeu-interface > button:focus-visible, #sw-jeu-panneau [data-sw-jeu-tab]:focus-visible {outline:2px solid var(--accentClr);outline-offset:3px;}
-#sw-jeu-panneau [data-sw-jeu-page] > .sw-h4 {font:600 18px/1.3 "Bricolage Grotesque",Arial,sans-serif;color:var(--accentClr);margin:16px 0 8px;}
-@media(max-width:550px){#sw-jeu-interface #sw-jeu-panneau{padding:12px;}#sw-jeu-panneau > .sw-h3{font-size:21px;}#sw-jeu-panneau [data-sw-jeu-tab]{font-size:13px;}}
+/* V7.6.3 — Les caprices du hasard : interface éditoriale */
+#sw-jeu-interface{--sj-bg:#eeebe4;--sj-card:#ded9d0;--sj-ink:#292c2c;--sj-muted:#526368;--sj-accent:#41676c;--sj-line:#c9c3b9;--sj-selected:#d9ded8;--sj-terra:#99594e;font:400 14px/1.5 "DM Sans",Arial,sans-serif;color:var(--sj-ink)!important;}
+[data-color-scheme="dark"] #sw-jeu-interface{--sj-bg:#223236;--sj-card:#2b4145;--sj-ink:#eeebe4;--sj-muted:#bdc5c3;--sj-accent:#a3c4c6;--sj-line:#40565a;--sj-selected:#36565c;--sj-terra:#d6a398;}
+#sw-jeu-interface #sw-jeu-panneau{padding:24px!important;background:var(--sj-bg)!important;color:var(--sj-ink)!important;border:1px solid var(--sj-line)!important;border-radius:12px!important;}
+#sw-jeu-interface [hidden]{display:none!important;}
+#sw-jeu-interface > button{background:var(--sw-frequency-surface)!important;padding:10px 18px!important;border-radius:7px!important;}
+#sw-jeu-panneau .sj-header{padding-bottom:16px;border-bottom:2px solid transparent;border-image:var(--sw-frequency) 1;}
+#sw-jeu-panneau .sj-kicker{font:500 11px/1.5 "DM Sans",sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:var(--sj-accent);margin:8px 0;}
+#sw-jeu-panneau .sj-title{font:700 29px/1.2 "Bricolage Grotesque",sans-serif;color:var(--sj-accent);}
+#sw-jeu-panneau .sj-subtitle{font:600 23px/1.4 "Caveat",cursive;color:var(--sj-muted);}
+#sw-jeu-panneau .sj-heading{font:600 24px/1.3 "Bricolage Grotesque",sans-serif;color:var(--sj-accent);}
+#sw-jeu-panneau .sj-intro{color:var(--sj-muted);margin:6px 0 12px;}
+#sw-jeu-interface #sw-jeu-panneau > [role="group"]{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:0!important;}
+#sw-jeu-interface #sw-jeu-panneau button[data-sw-jeu-tab]{background:transparent!important;border:0!important;border-bottom:1px solid var(--sj-line)!important;outline:none!important;box-shadow:none!important;border-radius:0!important;color:var(--sj-muted)!important;padding:12px 4px!important;font:600 15px/1.4 "Bricolage Grotesque",sans-serif!important;}
+#sw-jeu-interface #sw-jeu-panneau button[data-sw-jeu-tab][aria-pressed="true"]{border-bottom:2px solid var(--sj-accent)!important;color:var(--sj-accent)!important;}
+#sw-jeu-panneau [data-sw-jeu-tab] small{display:block;font:400 12px/1.5 "DM Sans",sans-serif;}
+#sw-jeu-panneau [data-jeu-solde]{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--sj-line);padding:4px 0 12px;color:var(--sj-muted);}
+#sw-jeu-panneau .sj-points{display:grid;text-align:center;}.sj-points strong{font:700 27px/1.1 "Bricolage Grotesque",sans-serif;color:var(--sj-accent);}
+#sw-jeu-interface #sw-jeu-panneau [data-jeu-cartes]{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:8px!important;}
+#sw-jeu-interface #sw-jeu-panneau [data-narr-cartes]{display:grid!important;grid-template-columns:1fr!important;gap:0!important;}
+#sw-jeu-interface #sw-jeu-panneau :is([data-jeu-cartes],[data-narr-cartes]) > button{color:var(--sj-ink)!important;background:transparent!important;border:0!important;outline:none!important;box-shadow:none!important;white-space:normal!important;text-align:left!important;padding:12px!important;}
+#sw-jeu-interface #sw-jeu-panneau [data-jeu-cartes] > button{display:grid!important;grid-template-columns:1fr 1fr;align-items:center;justify-items:start!important;background:var(--sj-card)!important;border-radius:6px!important;gap:6px!important;}
+#sw-jeu-panneau [data-jeu-cartes] > button span{grid-row:2;grid-column:1/-1;}
+#sw-jeu-panneau [data-jeu-cartes] > button strong{grid-row:1;grid-column:2;justify-self:end;font:700 23px/1.2 "Bricolage Grotesque",sans-serif;color:var(--sj-accent);}
+#sw-jeu-interface #sw-jeu-panneau [data-narr-cartes] > button{display:flex!important;align-items:center;gap:16px!important;border-bottom:1px solid var(--sj-line)!important;border-radius:0!important;}
+#sw-jeu-panneau .sj-family-text{flex:1;min-width:0;display:block;}.sj-family-text strong{display:block;color:var(--sj-accent);font:600 16px/1.4 "Bricolage Grotesque",sans-serif;}.sj-family-text div{color:var(--sj-muted);font:400 13px/1.5 "DM Sans",sans-serif;}
+#sw-jeu-panneau [data-narr-cartes] > button:last-child .sj-family-text strong{color:var(--sj-terra);}
+#sw-jeu-panneau :is([data-jeu-cartes],[data-narr-cartes]) > button::before{content:"";display:block;width:24px;height:24px;flex:none;background:var(--sj-accent);mask:var(--jeu-icon) center/contain no-repeat;-webkit-mask:var(--jeu-icon) center/contain no-repeat;}
+#sw-jeu-panneau [data-narr-cartes] > button::after{content:"○";color:var(--sj-muted);font-size:20px;}
+#sw-jeu-panneau [data-narr-cartes] > button[aria-pressed="true"]::after{content:"✓";color:var(--sj-accent);}
+#sw-jeu-interface #sw-jeu-panneau :is([data-jeu-cartes],[data-narr-cartes]) > button[aria-pressed="true"]{background:var(--sj-selected)!important;box-shadow:inset 0 -2px var(--sj-accent)!important;}
+#sw-jeu-interface #sw-jeu-panneau button:focus-visible{outline:2px dashed var(--sj-accent)!important;outline-offset:2px;}
+#sw-jeu-panneau .sj-fields{display:grid;grid-template-columns:minmax(0,1fr) 100px;gap:12px;margin:16px 0;}.sj-fields label{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--sj-muted);}
+#sw-jeu-panneau .sj-fields input{display:block;width:100%!important;box-sizing:border-box;padding:10px!important;border:1px solid var(--sj-line)!important;border-radius:5px!important;background:var(--sj-card)!important;color:var(--sj-ink)!important;font:400 14px "DM Sans",sans-serif!important;}
+#sw-jeu-interface #sw-jeu-panneau :is([data-jeu-lancer],[data-narr-lancer]){display:block;width:100%;padding:12px!important;background:#41676c!important;color:#fff!important;border:0!important;border-radius:5px!important;}
+#sw-jeu-panneau button:disabled{opacity:.55;cursor:not-allowed;}
+#sw-jeu-interface #sw-jeu-panneau .sw-box-border{background:transparent!important;border:0!important;border-top:1px solid var(--sj-line)!important;border-radius:0!important;padding:16px 0!important;}
+#sw-jeu-interface #sw-jeu-panneau :is(.sw-h3,.sw-h4,.sw-petrol-text,a){color:var(--sj-accent)!important;}
+#sw-jeu-interface #sw-jeu-panneau .sw-terra-text{color:var(--sj-terra)!important;}
+#sw-jeu-panneau .sj-situation{font:600 24px/1.4 "Caveat",cursive;color:var(--sj-accent);margin:12px 0;}
+@media(max-width:850px){#sw-jeu-interface #sw-jeu-panneau [data-jeu-cartes]{grid-template-columns:repeat(3,minmax(0,1fr))!important;}}
+@media(max-width:480px){#sw-jeu-interface #sw-jeu-panneau{padding:14px!important;}#sw-jeu-interface #sw-jeu-panneau [data-jeu-cartes]{grid-template-columns:repeat(2,minmax(0,1fr))!important;}}
+#sw-jeu-panneau [data-jeu-cartes] > button:nth-child(1) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M9%203H5v4M15%203h4v4M5%2017v4h4m10-4v4h-4%22%2F%3E%3Cpath%20d%3D%22M9%209h6v6H9z%22%2F%3E%3C%2Fsvg%3E");}
+#sw-jeu-panneau [data-jeu-cartes] > button:nth-child(2) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M2%2012s3.5-7%2010-7%2010%207%2010%207-3.5%207-10%207S2%2012%202%2012Z%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%223%22%2F%3E%3C%2Fsvg%3E");}
+#sw-jeu-panneau [data-jeu-cartes] > button:nth-child(3) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m6%2018%2012-12M3%2015l6%206M15%203l6%206M2%2018l4%204M18%202l4%204%22%2F%3E%3C%2Fsvg%3E");}
+#sw-jeu-panneau [data-jeu-cartes] > button:nth-child(4) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%2011a8%208%200%200%201-8%208H5l2-4a8%208%200%201%201%2014-4Z%22%2F%3E%3C%2Fsvg%3E");}
+#sw-jeu-panneau [data-jeu-cartes] > button:nth-child(5) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2022s8-4%208-11V5l-8-3-8%203v6c0%207%208%2011%208%2011Z%22%2F%3E%3Cpath%20d%3D%22m9%2012%202%202%204-4%22%2F%3E%3C%2Fsvg%3E");}
+#sw-jeu-panneau [data-jeu-cartes] > button:nth-child(6) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22m12%202%202.5%207.5L22%2012l-7.5%202.5L12%2022l-2.5-7.5L2%2012l7.5-2.5Z%22%2F%3E%3C%2Fsvg%3E");}
+#sw-jeu-panneau [data-narr-cartes] > button:nth-child(1) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%208h14v6a6%206%200%200%201-6%206H9a6%206%200%200%201-6-6Zm14%201h2a3%203%200%200%201%200%206h-2M6%203v2m5-2v2%22%2F%3E%3C%2Fsvg%3E");}
+#sw-jeu-panneau [data-narr-cartes] > button:nth-child(2) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%229%22%20cy%3D%227%22%20r%3D%223%22%2F%3E%3Cpath%20d%3D%22M2%2021v-2a7%207%200%200%201%2014%200v2M17%204a3%203%200%200%201%200%206m2%204a6%206%200%200%201%203%205v2%22%2F%3E%3C%2Fsvg%3E");}
+#sw-jeu-panneau [data-narr-cartes] > button:nth-child(3) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2210%22%2F%3E%3Cpath%20d%3D%22m16%208-2%206-6%202%202-6Z%22%2F%3E%3C%2Fsvg%3E");}
+#sw-jeu-panneau [data-narr-cartes] > button:nth-child(4) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%2012a9%209%200%201%200%203-7M3%204v8h8m1-5v5l4%202%22%2F%3E%3C%2Fsvg%3E");}
+#sw-jeu-panneau [data-narr-cartes] > button:nth-child(5) {--jeu-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2015a9%209%200%200%201-11-11%209%209%200%201%200%2011%2011Z%22%2F%3E%3Cpath%20d%3D%22M18%203v4m-2-2h4%22%2F%3E%3C%2Fsvg%3E");}
