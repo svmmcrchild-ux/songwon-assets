@@ -189,142 +189,142 @@ const footer=document.querySelector('.sw-map-footer');if(footer)footer.textConte
 const data={
   "center|Le centre ancien": {
     "description": "C'est autour de ces quelques rues que Songwon s'est progressivement développée. Les constructions anciennes côtoient des bâtiments plus récents, témoins des transformations qu'a connues la ville au cours des dernières décennies. Certains habitants y ont passé toute leur vie et se souviennent encore d'un Songwon bien différent de celui que connaissent les plus jeunes.",
-    "url": "",
+    "url": "/f24-le-centre-ancien",
     "image": ""
   },
   "center|Place centrale": {
     "description": "Lieu de passage autant que de rencontre, la place centrale accueille les habitants au fil de la journée. On s'y donne rendez-vous, on s'y attarde après avoir fait quelques courses et l'on y croise parfois des connaissances que l'on n'avait pas vues depuis longtemps. À certaines occasions, les festivités locales viennent interrompre le rythme ordinaire de la place.",
-    "url": "",
+    "url": "/f25-place-centrale",
     "image": ""
   },
   "center|Bâtiments historiques": {
     "description": "Quelques constructions ont échappé aux transformations successives de Songwon. Derrière leurs façades parfois vieillissantes subsistent les traces d'une ville que les nouvelles générations n'ont pas connue. Les anciens aiment raconter ce qui se trouvait autrefois à leur emplacement, non sans se contredire sur certains détails.",
-    "url": "",
+    "url": "/f27-batiments-historiques",
     "image": ""
   },
   "center|Les rues commerçantes": {
     "description": "Les devantures se succèdent le long des rues, entre les commerces familiaux installés depuis plusieurs générations et les enseignes apparues plus récemment. Les commerçants connaissent souvent leurs clients par leur nom, parfois même leurs parents et leurs grands-parents. On y vient autant pour faire ses achats que pour prendre des nouvelles.",
-    "url": "",
+    "url": "/f30-les-rues-commercantes",
     "image": ""
   },
   "center|Marché traditionnel": {
     "description": "Dès les premières heures de la matinée, les étals se remplissent de légumes, de poissons, de fruits et de produits venus des exploitations voisines. Les conversations se mêlent aux appels des marchands, aux négociations et aux bruits des préparatifs. Il n'est pas rare d'y apprendre les dernières nouvelles de Songwon avant même d'avoir terminé ses courses.",
-    "url": "",
+    "url": "/f31-marche-traditionnel",
     "image": ""
   },
   "center|Restaurants et boutiques": {
     "description": "De petits restaurants, des épiceries, des boutiques de vêtements et toutes sortes de commerces occupent les rez-de-chaussée des bâtiments. Certaines adresses se transmettent de génération en génération, tandis que d'autres tentent de séduire une clientèle plus jeune. Aux heures des repas, les odeurs de cuisine s'échappent jusque dans les rues.",
-    "url": "",
+    "url": "/f32-restaurants-et-boutiques",
     "image": ""
   },
   "center|Les bâtiments publics": {
     "description": "Une partie de la vie administrative et collective de Songwon s'organise encore dans le centre de la ville. Les habitants s'y rendent pour leurs démarches, pour obtenir des renseignements ou pour solliciter les services dont ils ont besoin. Dans une ville de cette taille, il est parfois difficile de régler une affaire sans rencontrer un visage familier.",
-    "url": "",
+    "url": "/f26-les-batiments-publics",
     "image": ""
   },
   "center|Bibliothèques": {
     "description": "Entre les rayonnages, les tables de lecture et les collections de journaux, les bibliothèques offrent un peu de tranquillité à ceux qui en cherchent. Les élèves viennent y travailler, les habitants y empruntent des ouvrages et certains s'attardent sur les publications des années passées. Il arrive que l'on y retrouve des traces d'un Songwon dont on avait presque oublié l'existence.",
-    "url": "",
+    "url": "/f28-bibliotheques",
     "image": ""
   },
   "center|Poste de police": {
     "description": "Les policiers de Songwon s'occupent principalement des affaires ordinaires d'une petite ville : différends entre voisins, accidents de la circulation, objets perdus ou plaintes diverses. Ils connaissent les rues, les habitudes des habitants et, pour certains, les familles auprès desquelles ils ont eux-mêmes grandi. Toutes les journées ne se ressemblent pas pour autant.",
-    "url": "",
+    "url": "/f29-poste-de-police",
     "image": ""
   },
   "center|Les habitations du centre": {
     "description": "Les maisons anciennes côtoient les constructions de briques et de béton, parfois séparées par d'étroites ruelles. Derrière les murs et les portails se déroule une vie plus intime, rythmée par les repas familiaux, les visites des voisins et les habitudes de chacun. Certaines familles occupent la même adresse depuis plusieurs générations.",
-    "url": "",
+    "url": "/f33-les-habitations-du-centre",
     "image": ""
   },
   "east|Le quartier scolaire": {
     "description": "Une grande partie de la jeunesse de Songwon se retrouve quotidiennement dans ce quartier. Les journées s'y succèdent au rythme des sonneries, des cours, des activités sportives et des heures d'étude qui se prolongent parfois jusque dans la soirée. Entre les amitiés qui se nouent, les premières histoires d'amour et les inquiétudes liées à l'avenir, chacun y construit des souvenirs dont il ne mesure pas encore l'importance.",
-    "url": "",
+    "url": "/f34-le-quartier-scolaire",
     "image": ""
   },
   "east|Les rues animées": {
     "description": "Au fil des dernières années, de nouvelles enseignes ont fait leur apparition dans les rues de Songwon est. Les adolescents s'y retrouvent après les cours, les jeunes adultes y passent une partie de leur temps libre et les commerçants tentent de suivre des modes qui semblent changer toujours plus vite. Les vitrines, les affiches et la musique qui s'échappe de certaines boutiques donnent au quartier un visage bien différent de celui du centre ancien.",
-    "url": "",
+    "url": "/f35-les-rues-animees",
     "image": ""
   },
   "east|Salle d’arcade": {
     "description": "Les mélodies électroniques et le bruit des boutons se mêlent aux exclamations des joueurs venus dépenser quelques pièces. Certains s'y retrouvent régulièrement pour battre leurs propres records ou défier leurs amis, tandis que d'autres se contentent de regarder les parties en attendant leur tour. On y perd facilement la notion du temps, surtout lorsqu'il faudrait déjà être rentré chez soi.",
-    "url": "",
+    "url": "/f36-salle-d-arcade",
     "image": ""
   },
   "east|Vidéoclub": {
     "description": "Des rangées de cassettes VHS occupent les étagères, entre les productions coréennes, les films hongkongais et les grandes productions étrangères. Les habitués viennent chercher les dernières nouveautés, demander conseil ou emprunter une nouvelle fois un film qu'ils connaissent pourtant presque par cœur. Le choix d'une cassette peut parfois prendre autant de temps que le visionnage lui-même.",
-    "url": "",
+    "url": "/f37-videoclub",
     "image": ""
   },
   "east|Café": {
     "description": "Autour d'une tasse de café, d'un thé ou d'une boisson fraîche, les conversations s'étirent parfois bien au-delà de ce qui était prévu. Les jeunes adultes y retrouvent leurs amis, les couples viennent y passer un moment à deux et certains habitants apprécient simplement de pouvoir s'y asseoir loin de l'agitation des rues. La musique diffusée dans la salle accompagne discrètement les discussions.",
-    "url": "",
+    "url": "/f38-cafe",
     "image": ""
   },
   "east|Les équipements publics": {
     "description": "Le développement de Songwon s'est accompagné de la construction de nouveaux équipements destinés à répondre aux besoins d'une population croissante. Les habitants de tous les quartiers s'y croisent pour des raisons aussi diverses que les soins, les loisirs ou les activités sportives. Ces lieux témoignent d'une ville qui s'est progressivement transformée sans perdre tout à fait ses habitudes de petite communauté.",
-    "url": "",
+    "url": "/f39-les-equipements-publics",
     "image": ""
   },
   "east|Centre médical": {
     "description": "Les habitants viennent y consulter pour les maux du quotidien, faire soigner une blessure ou obtenir un avis médical. Dans les salles d'attente, les conversations s'engagent parfois entre des personnes qui ne se connaissent que de vue. Les situations les plus graves nécessitent toutefois un déplacement vers un établissement hospitalier plus important, en dehors de Songwon.",
-    "url": "",
+    "url": "/f40-centre-medical",
     "image": ""
   },
   "east|Parc": {
     "description": "Quelques allées traversent cet espace de verdure aménagé au milieu des constructions plus récentes. Les enfants viennent y jouer, les personnes âgées s'y retrouvent pour discuter et les promeneurs profitent des bancs à l'ombre des arbres. À la fin des journées d'été, lorsque la chaleur devient plus supportable, le parc retrouve une animation que les premières heures du matin ne laissaient pas deviner.",
-    "url": "",
+    "url": "/f41-parc",
     "image": ""
   },
   "east|Gymnase": {
     "description": "Les entraînements, les rencontres sportives et certaines activités collectives rythment la vie du gymnase. Les élèves y côtoient des habitants venus pratiquer un sport après leur journée de travail, parfois avec davantage d'enthousiasme que de talent. Il accueille aussi, à l'occasion, des manifestations réunissant une partie de la communauté locale.",
-    "url": "",
+    "url": "/f42-gymnase",
     "image": ""
   },
   "east|Les quartiers résidentiels": {
     "description": "Les immeubles et les ensembles résidentiels de Songwon est témoignent des transformations urbaines des dernières décennies. De nombreuses familles s'y sont installées à mesure que la ville se développait, certaines venues du centre ancien, d'autres de communes voisines. Dans les espaces communs, les cages d'escalier et les petites aires de jeux, les habitants apprennent progressivement à connaître ceux avec lesquels ils partagent leur quotidien.",
-    "url": "",
+    "url": "/f43-les-quartiers-residentiels",
     "image": ""
   },
   "west|La gare": {
     "description": "Pour certains habitants, la gare représente le point de départ d'une journée de travail ; pour d'autres, celui d'un voyage attendu depuis longtemps. Les trains relient Songwon aux villes voisines et permettent à ceux qui le souhaitent de rejoindre des horizons plus lointains. Sur les quais se croisent ceux qui partent, ceux qui reviennent et ceux qui attendent, parfois avec une impatience qu'ils peinent à dissimuler. Aux alentours, quelques commerces vivent au rythme des arrivées et des départs.",
-    "url": "",
+    "url": "/f44-la-gare",
     "image": ""
   },
   "west|Les quartiers résidentiels": {
     "description": "Les rues de Songwon ouest sont principalement bordées de maisons individuelles, souvent construites en briques ou en béton au cours des dernières décennies. Derrière les portails, de petits jardins, des cours et des espaces de rangement témoignent des habitudes de leurs occupants. Les relations de voisinage se sont tissées au fil des années, entre les services que l'on se rend, les conversations échangées dans la rue et les petites mésententes du quotidien.",
-    "url": "",
+    "url": "/f46-les-quartiers-residentiels",
     "image": ""
   },
   "nature|Les terres agricoles": {
     "description": "Au sud de la ville, les habitations s'espacent progressivement pour laisser place aux champs, aux rizières, aux exploitations maraîchères et aux petits hameaux. Le paysage change au rythme des saisons et des travaux agricoles, dont dépendent encore plusieurs familles de Songwon. Certains habitants viennent y travailler chaque jour, tandis que d'autres y retrouvent des proches ou empruntent simplement les chemins qui traversent la campagne. À quelques kilomètres seulement des rues commerçantes, le temps semble parfois s'écouler autrement.",
-    "url": "",
+    "url": "/f45-les-terres-agricoles",
     "image": ""
   },
   "nature|La forêt": {
     "description": "Les collines boisées qui dominent Songwon offrent aux habitants un paysage familier, visible depuis une grande partie de la ville. Plusieurs sentiers permettent de rejoindre des clairières, de gagner les hauteurs ou de s'éloigner quelque temps de l'agitation des quartiers. Les promeneurs, les familles et les adolescents en quête d'un peu de liberté fréquentent régulièrement les bois. Les plus anciens connaissent encore des chemins que les générations suivantes empruntent rarement. Lorsque le jour décline, les bruits de la ville s'effacent progressivement derrière ceux de la forêt.",
-    "url": "",
+    "url": "/f47-la-foret",
     "image": ""
   },
   "legend|La femme du vieux pont": {
     "description": "Depuis plusieurs générations, le vieux pont permet aux habitants de rejoindre l'autre rive de la rivière. On le traverse au quotidien, on s'y arrête pour regarder l'eau et les adolescents aiment parfois s'y retrouver à l'écart des regards. Une vieille histoire raconte pourtant qu'une femme vêtue à la manière d'une autre époque apparaîtrait près du parapet à la tombée de la nuit. Personne ne semble savoir qui elle serait, ni ce qu'elle attendrait.",
-    "url": "",
+    "url": "/t18-comprendre-l-univers",
     "image": ""
   },
   "legend|Le sentier qui ramène au départ": {
     "description": "Parmi les nombreux chemins qui traversent les collines boisées, il en existerait un dont les promeneurs ne parviendraient jamais à atteindre l'extrémité. Ceux qui affirment l'avoir emprunté racontent s'être retrouvés à leur point de départ après avoir marché parfois longtemps. Les témoignages divergent et personne ne semble capable d'indiquer précisément où commence ce fameux sentier. La zone indiquée sur la carte ne correspond donc qu'aux environs auxquels la légende est généralement associée.",
-    "url": "",
+    "url": "/t18-comprendre-l-univers",
     "image": ""
   },
   "legend|Les lumières de la carrière": {
     "description": "Abandonnée depuis plusieurs années, l'ancienne carrière se trouve à l'écart des habitations. La végétation a progressivement repris possession des lieux, parmi les traces laissées par l'exploitation et les anciennes installations. Quelques habitants prétendent y avoir aperçu des lumières après la tombée de la nuit, sans jamais parvenir à s'accorder sur leur origine. Malgré les mises en garde liées à la dangerosité du site, la carrière continue d'éveiller la curiosité des plus aventureux.",
-    "url": "",
+    "url": "/t18-comprendre-l-univers",
     "image": ""
   },
   "legend|Le gardien de la montagne": {
     "description": "Dans les collines qui dominent Songwon subsistent de vieilles histoires associées à Sansin, le gardien des montagnes. Les récits évoquent tantôt un vieillard sous un pin, tantôt un tigre aperçu entre les arbres ou une présence qui aurait guidé des voyageurs égarés. Aucun lieu précis n'est associé à ces apparitions. La légende appartient davantage à la montagne elle-même qu'à l'un de ses sentiers. Quelques anciens continuent néanmoins de rappeler qu'il convient de respecter les lieux que l'on traverse, même lorsque l'on ne croit plus aux histoires qui leur sont attachées.",
-    "url": "",
+    "url": "/t18-comprendre-l-univers",
     "image": ""
   }
 };
