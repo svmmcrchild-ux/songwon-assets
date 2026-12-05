@@ -404,4 +404,22 @@ new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:['data-
 const footer=map.querySelector('.sw-map-footer');if(footer)footer.textContent='SONGWON · 1995';
 })();
 
+
+/* V3.2 — workspace layout, preserving existing handlers */
+(()=>{
+ const map=document.querySelector('.sw-map'), layout=map?.querySelector('.sw-map-detail-layout'), stage=layout?.querySelector('.sw-map-stage');
+ const filters=map?.querySelector('.sw-map-filters'), nav=stage?.querySelector('.sw-map-navigation'), key=map?.querySelector('.sw-map-key'), detail=layout?.querySelector('.sw-map-detail'), measure=map?.querySelector('.sw-map-measure-panel');
+ if(!stage||!filters||!nav||!key||!detail||!measure)return;
+ const controls=document.createElement('div');controls.className='sw-map-controls';filters.before(controls);controls.append(filters,nav);
+ const sidebar=document.createElement('div');sidebar.className='sw-map-sidebar';layout.append(sidebar);sidebar.append(key,detail,measure);
+ function syncPanel(){key.hidden=!detail.hidden||!measure.hidden;if(!measure.hidden&&!detail.hidden){detail.querySelector('.sw-map-detail-close')?.click();} }
+ new MutationObserver(syncPanel).observe(detail,{attributes:true,attributeFilter:['hidden']});
+ new MutationObserver(syncPanel).observe(measure,{attributes:true,attributeFilter:['hidden']});syncPanel();
+ const full=document.createElement('button');full.type='button';full.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M9 9l-6-6m12 6 6-6M9 15l-6 6m12-6 6 6"/></svg>';nav.insertBefore(full,nav.querySelector('.sw-map-zoom-status'));
+ function expanded(){return document.fullscreenElement===map||map.classList.contains('sw-map-expanded');}
+ function fit(){const h=window.innerHeight;const chrome=layout.getBoundingClientRect().top-map.getBoundingClientRect().top;const footer=map.querySelector('.sw-map-footer');const reserve=(footer?.getBoundingClientRect().height||20)+30;map.style.setProperty('--sw-map-height',Math.max(180,Math.floor(h-chrome-reserve))+'px');full.title=expanded()?'Quitter le plein écran':'Afficher en plein écran';full.setAttribute('aria-label',full.title);full.setAttribute('aria-pressed',String(expanded()));}
+ full.addEventListener('click',async()=>{if(document.fullscreenElement===map){await document.exitFullscreen();}else if(map.classList.contains('sw-map-expanded')){map.classList.remove('sw-map-expanded');}else{try{if(!map.requestFullscreen)throw Error();await map.requestFullscreen();}catch(e){map.classList.add('sw-map-expanded');}}fit();});
+ document.addEventListener('fullscreenchange',fit);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&map.classList.contains('sw-map-expanded')){map.classList.remove('sw-map-expanded');fit();}});window.addEventListener('resize',fit);if(typeof ResizeObserver!=='undefined')new ResizeObserver(fit).observe(controls);if(document.fonts?.ready)document.fonts.ready.then(fit);fit();
+})();
+
 } if(document.readyState=== "loading") document.addEventListener("DOMContentLoaded",initSongwonMap,{once:true}); else initSongwonMap();})();
