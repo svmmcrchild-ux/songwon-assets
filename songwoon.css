@@ -6044,3 +6044,48 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 .sw-pa-v84 .sw-pa-external-list [data-icon="images"]{--pa-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%226%22%20y%3D%223%22%20width%3D%2215%22%20height%3D%2215%22%20rx%3D%222%22%2F%3E%3Cpath%20d%3D%22M3%207v12a2%202%200%200%200%202%202h12m-9-6%204-4%203%203%203-4%203%203%22%2F%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%227%22%20r%3D%221%22%2F%3E%3C%2Fsvg%3E");}
 
 .sw-pa-v84 .sw-pa-external-list [data-icon="rss"]{--pa-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2011a9%209%200%200%201%209%209M4%204a16%2016%200%200%201%2016%2016%22%2F%3E%3Ccircle%20cx%3D%225%22%20cy%3D%2219%22%20r%3D%221%22%2F%3E%3C%2Fsvg%3E");}
+
+/* V84.1 — PA compacte, première ligne inchangée */
+.sw-pa.sw-pa-v84 .sw-pa-mosaic > .sw-pa-news {background:#36565c!important;color:#eeebe4!important;}
+.sw-pa-v84 .sw-pa-news-content {color:#eeebe4;line-height:1.45;font-size:12px;}
+.sw-pa-v84 .sw-pa-news-content .sw-terra-text {color:#dec9b3!important;}
+.sw-pa-v84 .sw-pa-tape-label > span {display:block;font-weight:400;line-height:1.15;}
+.sw-pa.sw-pa-v84 .sw-pa-mosaic {gap:7px;grid-template-rows:auto auto auto;align-content:start;}
+.sw-pa.sw-pa-v84 .sw-pa-mosaic > div:not(.sw-pa-bottom),.sw-pa.sw-pa-v84 .sw-pa-bottom > div {padding:8px 12px;min-height:0;}
+.sw-pa.sw-pa-v84 .sw-pa-mosaic h3 {font-size:18px!important;line-height:1.15!important;margin-bottom:4px!important;padding-bottom:4px!important;}
+.sw-pa-v84 .sw-pa-mosaic .sw-pa-kicker {margin-bottom:3px;line-height:1.1;}
+.sw-pa.sw-pa-v84 .sw-pa-guide-list {gap:1px 10px;}
+.sw-pa-v84 .sw-pa-guide-list a {padding:0;line-height:1.25;}
+.sw-pa-v84 .sw-pa-guide-list .sw-pa-icon {width:15px;height:15px;flex-basis:15px;}
+.sw-pa-v84 .sw-pa-external-list {gap:3px;}
+.sw-pa-v84 .sw-pa-external-list a {padding:3px 5px;line-height:1.2;}
+.sw-pa-v84 .sw-pa-topsites {margin-top:5px;}
+.sw-pa.sw-pa-v84 .sw-pa-topsites h3 {font-size:13px!important;}
+.sw-pa-v84 .sw-pa-topsites-list a {width:23px;height:23px;}
+.sw-pa-v84 .sw-pa-frequency {height:17px;margin:2px 0;}
+.sw-pa-v84 .sw-pa-mixtape summary {padding:5px 8px;}
+.sw-pa-v84 .sw-pa-bottom {gap:7px;}
+.sw-pa-v84 .sw-pa-wanted-list {grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;}
+.sw-pa-v84 .sw-pa-staff-avatar,.sw-pa-v84 .sw-pa-wanted-avatar {width:42px;max-width:100%;}
+.sw-pa-v84 .sw-pa-wanted-caption:empty {display:none;}
+@media(min-width:851px){
+.sw-pa.sw-pa-v84 .sw-pa-mosaic > .sw-pa-partners {padding:7px 5px;}
+.sw-pa.sw-pa-v84 .sw-pa-partners h3 {font-size:13px!important;}
+.sw-pa-v84 .sw-pa-partners h3 .sw-pa-icon {display:inline-block;margin:0 3px 0 0;width:13px;height:13px;}
+.sw-pa-v84 .sw-pa-partners-content {flex:0 0 auto;justify-content:flex-start;gap:3px;}
+.sw-pa-v84 .sw-pa-partner-slot {flex:0 0 26px;width:74px;height:26px;}
+}
+@media(max-width:850px){.sw-pa-v84 .sw-pa-wanted-list {grid-template-columns:repeat(5,minmax(0,1fr));}}
+
+/* V84.1 — finition après inspection */
+.sw-pa.sw-pa-v84 .sw-pa-mosaic > .sw-pa-news {background:#36565c!important;}
+.sw-pa.sw-pa-v84 .sw-pa-news h3 {color:#eeebe4!important;}
+.sw-pa.sw-pa-v84 .sw-pa-news .sw-pa-kicker {color:#dec9b3!important;}
+.sw-pa.sw-pa-v84 .sw-pa-news-content {color:#eeebe4!important;}
+.sw-pa.sw-pa-v84 .sw-pa-mixtape {grid-area:mixtape;}
+@media(min-width:851px){
+.sw-pa.sw-pa-v84 .sw-pa-bottom {grid-template-columns:112px minmax(0,1fr);}
+.sw-pa.sw-pa-v84 .sw-pa-partners-content {flex:0 0 auto;gap:3px;}
+.sw-pa.sw-pa-v84 .sw-pa-partner-slot {flex:0 0 24px;height:24px;width:74px;}
+}
+@media(min-width:651px) and (max-width:850px){.sw-pa.sw-pa-v84 .sw-pa-bottom {grid-template-columns:112px minmax(0,1fr);}}
