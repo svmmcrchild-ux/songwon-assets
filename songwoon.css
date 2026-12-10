@@ -5961,3 +5961,24 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 .sw-forum-panel .sw-panel-description img { height:100%; width:100%; object-fit:cover; }
 .sw-viewforum .sw-forum-panel .sw-panel-visual { display:none; }
 .sw-viewforum .sw-forum-panel .sw-panel-copy { font-size:13px; color:var(--contrastLight); }
+
+
+/* V83.1 — Alignement des pieds de cartes sur l’index */
+.sw-archive-grid > .sw-forum-panel .sw-panel-footer {
+  align-items: end;
+}
+.sw-archive-grid > .sw-forum-panel .sw-panel-footer-details {
+  align-self: start;
+}
+.sw-archive-grid > .sw-forum-panel .sw-panel-last-text {
+  min-height: 4.95em; /* trois lignes, même sans dernier message */
+}
+.sw-viewforum .sw-archive-grid > .sw-forum-panel .sw-panel-footer {
+  align-items: center;
+}
+.sw-viewforum .sw-archive-grid > .sw-forum-panel .sw-panel-footer-details {
+  align-self: auto;
+}
+.sw-viewforum .sw-archive-grid > .sw-forum-panel .sw-panel-last-text {
+  min-height: 0;
+}
