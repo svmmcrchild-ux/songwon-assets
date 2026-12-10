@@ -5952,3 +5952,12 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 .sw-pa .sw-pa-guide-player:hover {text-decoration:underline;}
 .sw-pa .sw-pa-guide-player .sw-pa-icon {width:17px;height:17px;flex:0 0 17px;}
 .sw-pa-icon[data-icon="footprints"] {--pa-icon:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M4%2016.5c0-1.5%201-2.5%202-3.5s2-2.5%202-5c0-2-1-4-3-4S2%206%202%209c0%202%201%204%202%205.5Z%22%2F%3E%3Cpath%20d%3D%22M4%2019v1a2%202%200%200%200%204%200v-1Z%22%2F%3E%3Cg%20transform%3D%22translate%2810%20-2%29%22%3E%3Cpath%20d%3D%22M4%2016.5c0-1.5%201-2.5%202-3.5s2-2.5%202-5c0-2-1-4-3-4S2%206%202%209c0%202%201%204%202%205.5Z%22%2F%3E%3Cpath%20d%3D%22M4%2019v1a2%202%200%200%200%204%200v-1Z%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E");}
+
+
+/* V83 — Image et texte indépendants dans FORUM_DESC */
+.sw-forum-panel .sw-panel-copy { font:400 12px/1.6 "DM Sans",Arial,sans-serif; color:var(--sw-ink); overflow-wrap:anywhere; }
+.sw-forum-panel .sw-panel-copy:empty { display:none; }
+.sw-forum-panel .sw-panel-description { box-sizing:border-box; height:105px; padding:0; }
+.sw-forum-panel .sw-panel-description img { height:100%; width:100%; object-fit:cover; }
+.sw-viewforum .sw-forum-panel .sw-panel-visual { display:none; }
+.sw-viewforum .sw-forum-panel .sw-panel-copy { font-size:13px; color:var(--contrastLight); }
