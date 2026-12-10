@@ -6121,3 +6121,18 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 .sw-pa.sw-pa-v84 .sw-pa-partner-slot {flex:0 0 74px;height:24px;width:74px;}
 }
 @media(max-width:650px){.sw-pa.sw-pa-v84 .sw-pa-mosaic {grid-template-columns:minmax(0,1fr);grid-template-areas:"guide" "elsewhere" "news" "mixtape" "wanted" "partners";}}
+
+/* V84.3 — redistribution verticale sans nouvelle rangée */
+@media(min-width:1051px){
+.sw-pa.sw-pa-v84 .sw-pa-mosaic > .sw-pa-elsewhere {margin-bottom:28px;}
+.sw-pa.sw-pa-v84 .sw-pa-mosaic > .sw-pa-mixtape {margin-top:-28px;}
+.sw-pa.sw-pa-v84 .sw-pa-mixtape summary {padding:9px 10px;}
+.sw-pa.sw-pa-v84 .sw-pa-mixtape .sw-pa-spotify-link {margin-top:9px;}
+.sw-pa.sw-pa-v84 .sw-pa-wanted-list {gap:3px;align-content:center;}
+}
+@media(min-width:651px) and (max-width:1050px){
+.sw-pa.sw-pa-v84 .sw-pa-wanted-list {grid-template-columns:repeat(6,minmax(0,1fr));}
+}
+@media(max-width:650px){
+.sw-pa.sw-pa-v84 .sw-pa-wanted-list {grid-template-columns:repeat(6,minmax(0,1fr));}
+}
