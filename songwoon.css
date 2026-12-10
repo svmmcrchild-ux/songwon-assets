@@ -5982,3 +5982,33 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 .sw-viewforum .sw-archive-grid > .sw-forum-panel .sw-panel-last-text {
   min-height: 0;
 }
+
+/* V83.2 — Trame commune des cartes de l’index, sans toucher aux sous-forums */
+.sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) {
+  display: grid;
+  grid-template-rows: minmax(36px, auto) minmax(132px, auto) minmax(100px, auto);
+  align-content: start;
+  gap: 8px;
+}
+.sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) > .sw-panel-heading {
+  box-sizing: border-box;
+  align-self: stretch;
+}
+.sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) > .sw-panel-content {
+  align-self: stretch;
+  min-height: 132px;
+}
+.sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) > .sw-panel-footer {
+  box-sizing: border-box;
+  margin-top: 0;
+  min-height: 100px;
+  align-self: stretch;
+}
+@media (max-width: 780px) {
+  .sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) {
+    grid-template-rows: auto auto minmax(100px, auto);
+  }
+  .sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) > .sw-panel-content {
+    min-height: 0;
+  }
+}
