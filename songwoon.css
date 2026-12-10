@@ -6136,3 +6136,15 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 @media(max-width:650px){
 .sw-pa.sw-pa-v84 .sw-pa-wanted-list {grid-template-columns:repeat(6,minmax(0,1fr));}
 }
+
+/* V84.4 — espace transféré du guide aux actualités */
+.sw-pa.sw-pa-v84 .sw-pa-mosaic > .sw-pa-news {display:flex;flex-direction:column;min-height:0;}
+.sw-pa.sw-pa-v84 .sw-pa-news > .sw-pa-kicker,
+.sw-pa.sw-pa-v84 .sw-pa-news > h3,
+.sw-pa.sw-pa-v84 .sw-pa-news > .sw-pa-frequency {flex-shrink:0;}
+.sw-pa.sw-pa-v84 .sw-pa-news-content {min-height:0;max-height:90px;overflow-y:auto;overflow-x:hidden;scrollbar-width:thin;scrollbar-color:#bd958d transparent;padding-right:6px;}
+@media(min-width:1051px){
+.sw-pa.sw-pa-v84 .sw-pa-mosaic > .sw-pa-guide {margin-bottom:20px;}
+.sw-pa.sw-pa-v84 .sw-pa-mosaic > .sw-pa-news {margin-top:-20px;}
+.sw-pa.sw-pa-v84 .sw-pa-news-content {flex:1 1 0;max-height:none;}
+}
