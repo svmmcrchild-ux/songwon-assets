@@ -6197,3 +6197,37 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 @media (prefers-reduced-motion: reduce) {
   .sw-forum-panel .sw-panel-visual img { transition: none; }
 }
+
+
+/* V85.1 — monochrome chaud et lisibilité des statuts sur l’index */
+.sw-forum-panel .sw-panel-visual img {
+  filter: grayscale(1) sepia(.16) saturate(.65) contrast(.92);
+}
+[data-color-scheme="dark"] .sw-forum-panel .sw-panel-visual img {
+  filter: grayscale(1) sepia(.12) saturate(.65) contrast(.92) brightness(.91);
+}
+.sw-forum-panel .sw-panel-visual img:hover,
+[data-color-scheme="dark"] .sw-forum-panel .sw-panel-visual img:hover {
+  filter: none;
+}
+/* L’image native reste visible et conserve son état de lecture. */
+.sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) > .sw-panel-heading > .sw-panel-folder {
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: #41676c;
+}
+[data-color-scheme="dark"] .sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) > .sw-panel-heading > .sw-panel-folder {
+  color: #dec9b3;
+}
+.sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) > .sw-panel-heading > .sw-panel-folder::after {
+  content: "";
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 13px; height: 13px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%2011a9%209%200%200%201-9%209%2010%2010%200%200%201-4-.9L3%2021l1.9-5A9%209%200%201%201%2021%2011Z%22%2F%3E%3C%2Fsvg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%2011a9%209%200%200%201-9%209%2010%2010%200%200%201-4-.9L3%2021l1.9-5A9%209%200%201%201%2021%2011Z%22%2F%3E%3C%2Fsvg%3E") center / contain no-repeat;
+  pointer-events: none;
+}
