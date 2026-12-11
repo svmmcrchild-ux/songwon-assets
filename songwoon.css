@@ -6231,3 +6231,14 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
   mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M21%2011a9%209%200%200%201-9%209%2010%2010%200%200%201-4-.9L3%2021l1.9-5A9%209%200%201%201%2021%2011Z%22%2F%3E%3C%2Fsvg%3E") center / contain no-repeat;
   pointer-events: none;
 }
+
+
+/* V85.2 - Justification des descriptions sur l’index */
+.sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) .sw-panel-copy {
+  text-align: justify;
+  text-align-last: start;
+}
+.sw-archive-grid > .sw-forum-panel:not(.sw-viewforum *) .sw-panel-copy .sw-panel-subforums {
+  text-align: left;
+  text-align-last: auto;
+}
