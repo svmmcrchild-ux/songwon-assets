@@ -6181,3 +6181,19 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 @media(max-width:650px){
  .sw-pa.sw-pa-v84 .sw-pa-independent {grid-template-areas:"left" "right" "wanted" "partners";grid-template-rows:auto;}
 }
+
+/* V85 — Photographies des catégories : voile jour/nuit */
+.sw-forum-panel .sw-panel-visual img {
+  filter: grayscale(1) sepia(.35) saturate(.65);
+  transition: filter .5s ease;
+}
+[data-color-scheme="dark"] .sw-forum-panel .sw-panel-visual img {
+  filter: grayscale(1) sepia(.65) hue-rotate(135deg) saturate(.65) brightness(.88);
+}
+.sw-forum-panel .sw-panel-visual img:hover,
+[data-color-scheme="dark"] .sw-forum-panel .sw-panel-visual img:hover {
+  filter: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sw-forum-panel .sw-panel-visual img { transition: none; }
+}
