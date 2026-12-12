@@ -6242,3 +6242,56 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
   text-align: left;
   text-align-last: auto;
 }
+
+
+/* V85.3 — Mentions natives SCEditor : harmonisation jour/nuit */
+.sceditor-toolbar a.sceditor-button-mention,
+.sceditor-toolbar a[data-sceditor-command="mention"],
+.sceditor-toolbar a[data-sceditor-command="famention"] {
+  background: var(--neutralDark) !important;
+  color: var(--contrast) !important;
+  box-shadow: none !important;
+}
+.sceditor-toolbar a.sceditor-button-mention > div,
+.sceditor-toolbar a[data-sceditor-command="mention"] > div,
+.sceditor-toolbar a[data-sceditor-command="famention"] > div {
+  background: none !important;
+  width: 100% !important; height: 100% !important; margin: 0 !important;
+  display: flex !important; align-items: center; justify-content: center;
+  font-size: 0 !important;
+}
+.sceditor-toolbar a.sceditor-button-mention > div::before,
+.sceditor-toolbar a[data-sceditor-command="mention"] > div::before,
+.sceditor-toolbar a[data-sceditor-command="famention"] > div::before {
+  content: ""; display: block; width: 16px; height: 16px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+[data-color-scheme="dark"] .sceditor-toolbar a.sceditor-button-mention:not(.sw-editor-icon),
+[data-color-scheme="dark"] .sceditor-toolbar a[data-sceditor-command="mention"]:not(.sw-editor-icon),
+[data-color-scheme="dark"] .sceditor-toolbar a[data-sceditor-command="famention"]:not(.sw-editor-icon) { background: var(--neutralDark) !important; }
+.sceditor-toolbar a:is(.sceditor-button-mention,[data-sceditor-command="mention"],[data-sceditor-command="famention"]):is(:hover,.active,.hover) { color: var(--accentClr) !important; outline: 1px solid var(--neutralDarker); }
+.sceditor-dropdown.sceditor-mention {
+  background: var(--neutral) !important; color: var(--contrast) !important;
+  border: var(--border) !important; border-radius: 6px !important;
+  box-shadow: var(--sw-soft-shadow) !important; font-family: var(--font) !important;
+  padding: 10px !important;
+}
+.sceditor-mention #sceditor-input-mention {
+  background: var(--neutralDark) !important; color: var(--contrast) !important;
+  border: var(--border) !important; border-radius: 4px !important;
+  font: 13px var(--font) !important; padding: 5px 7px !important; width: 100% !important;
+}
+.sceditor-mention #sceditor-input-mention::placeholder { color: var(--contrastLight) !important; opacity: 1; }
+.sceditor-mention #sceditor-input-mention:focus { outline: 1px solid var(--accentClr); }
+.sceditor-mention #sceditor-mention-div { background: transparent !important; margin-top: 6px !important; }
+.sceditor-mention .sceditor-mention-user {
+  background: var(--neutralDarker) !important; color: var(--contrast) !important;
+  border: 1px solid transparent !important; border-radius: 4px !important;
+  font: 600 13px var(--font) !important; margin: 4px 0 !important;
+  padding: 4px 6px !important; text-align: left !important; cursor: pointer;
+}
+.sceditor-mention .sceditor-mention-user:is(:hover,.active,.selected,:focus-visible) {
+  background: var(--neutralDark) !important; border-color: var(--accentClr) !important;
+}
+.sceditor-mention .sceditor-mention-user img { width: 22px !important; height: 22px !important; object-fit: cover; border-radius: 4px; vertical-align: middle; margin-right: 6px !important; }
