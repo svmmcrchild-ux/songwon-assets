@@ -6334,3 +6334,40 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
   color: var(--accentClr) !important;
 }
 .sceditor-toolbar a.sceditor-button:focus-visible { outline: 2px solid var(--accentClr) !important; }
+
+
+/* V85.5 — Harmonisation des boutons SVG de SCEditor */
+.sceditor-toolbar a.sceditor-button.sw-editor-icon {
+  background: transparent !important;
+  color: var(--contrast) !important;
+  outline: none !important;
+  box-shadow: none !important;
+  border: 0 !important;
+}
+.sceditor-toolbar a.sceditor-button.sw-editor-icon > div {
+  opacity: 1 !important;
+  filter: none !important;
+  background: none !important;
+}
+.sceditor-toolbar a.sceditor-button.sw-editor-icon svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke-width: 1.8 !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+.sceditor-toolbar a.sceditor-button.sw-editor-icon:is(.active,.hover,:hover,:active,[aria-pressed="true"]):not(.disabled):not([aria-disabled="true"]) {
+  color: var(--accentClr) !important;
+  background: transparent !important;
+  outline: none !important;
+}
+.sceditor-toolbar a.sceditor-button.sw-editor-icon:is(.disabled,[aria-disabled="true"]) {
+  opacity: .72 !important;
+  color: var(--contrast) !important;
+  background: transparent !important;
+  cursor: default;
+}
+.sceditor-toolbar a.sceditor-button.sw-editor-icon:focus-visible {
+  outline: 2px solid var(--accentClr) !important;
+  outline-offset: -2px;
+}
