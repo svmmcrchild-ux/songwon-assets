@@ -6108,6 +6108,8 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
 .sw-pa.sw-pa-v84 .sw-pa-founder-mp {display:flex;color:var(--sw-pa-accent);padding:4px;}
 .sw-pa.sw-pa-v84 .sw-pa-external-list a {font-size:13px;}
 .sw-pa.sw-pa-v84 .sw-pa-partner-invite {display:flex;align-items:center;justify-content:center;gap:4px;margin-top:5px;padding:4px;background:#36565c;color:#eeebe4;border-radius:4px;font:600 12px/1.2 "DM Sans",sans-serif;}
+.sw-pa.sw-pa-v84 a.sw-pa-partner-invite,
+.sw-pa.sw-pa-v84 a.sw-pa-partner-invite:hover {color:#eeebe4 !important;}
 .sw-pa.sw-pa-v84 .sw-pa-partner-invite .sw-pa-icon {background:#eeebe4;width:12px;height:12px;}
 @media(min-width:1051px){
 .sw-pa.sw-pa-v84 .sw-pa-partners-content {gap:3px;align-items:center;}
