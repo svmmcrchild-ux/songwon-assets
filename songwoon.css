@@ -5098,6 +5098,8 @@ html[data-color-scheme="dark"] :is(#search_menu,.sw-search-form) input::placehol
 .sw-titlebar {background:var(--neutralDark);color:var(--contrast);}
 .sw-titlebar-accent {background:#36565c;color:#eeebe4;}
 .sw-titlebar-gradient {background:var(--sw-frequency);color:#172326;text-align:center;}
+/* Bandeaux de section : gradient documentaire pastel, jour uniquement. */
+:root:not([data-color-scheme="dark"]) .sw-titlebar-gradient:not([data-color-scheme="dark"] *) {background:linear-gradient(110deg,#b2c7c7,#ded9d0,#d7b4a9);}
 .sw-subbar {padding:6px 10px;border-radius:4px;background:var(--neutralDarker);color:var(--contrast);font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;}
 .sw-divider,.sw-line,.sw-dashed,.sw-divider-short {display:block;margin:12px 0;height:0;border:0;}
 .sw-divider {height:2px;background:var(--sw-frequency);}
@@ -6397,8 +6399,4 @@ body:has(form[name="post"] textarea[name="message"],#text_editor_textarea) .post
 body:has(form[name="post"] textarea[name="message"],#text_editor_textarea) .post:is(.row1,.row2) > .postbody {
   background:var(--neutral); color:var(--textColor); min-width:0;
   overflow-wrap:anywhere;
-}
-/* SONGWON — Masquer l'ancien bouton de copie */
-.codebox .copyCode {
-    display: none !important;
 }
