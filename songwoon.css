@@ -6371,3 +6371,30 @@ html[data-color-scheme="dark"] .sw-profile .sw-profile-group[data-sw-narrative-r
   outline: 2px solid var(--accentClr) !important;
   outline-offset: -2px;
 }
+
+/* SONGWON — V85.6 : navigation native et revision du sujet */
+/* Secours CSS lorsque le script Lucide ne transforme pas le lien Accueil. */
+.songwon-navigation .navbar a.mainmenu:is([href="/"],[href="/forum"],[href^="/forum?"],[href^="/?"],[href$="lightsout1995.forumactif.com"],[href$="lightsout1995.forumactif.com/"],[href$="lightsout1995.forumactif.com/forum"]):not(:has(svg)) {
+  display:inline-flex!important; align-items:center; justify-content:center;
+  width:44px; height:34px; margin:0 3px; padding:5px;
+  font-size:0!important; line-height:1; vertical-align:middle;
+  color:#41676c; border-radius:5px;
+}
+[data-color-scheme="dark"] .songwon-navigation .navbar a.mainmenu:is([href="/"],[href="/forum"],[href^="/forum?"],[href^="/?"],[href$="lightsout1995.forumactif.com"],[href$="lightsout1995.forumactif.com/"],[href$="lightsout1995.forumactif.com/forum"]):not(:has(svg)) {color:#eeebe4;}
+.songwon-navigation .navbar a.mainmenu:is([href="/"],[href="/forum"],[href^="/forum?"],[href^="/?"],[href$="lightsout1995.forumactif.com"],[href$="lightsout1995.forumactif.com/"],[href$="lightsout1995.forumactif.com/forum"]):not(:has(svg))::before {
+  content:""; display:block; flex:0 0 24px; width:24px; height:24px;
+  background:currentColor;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8'/%3E%3Cpath d='M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+/* Revision native : conteneurs usuels et structure du template sauvegarde. */
+:is(#topicreview,#topic_review,#topic-review,.topic-review,.topic_review),
+body:has(form[name="post"] textarea[name="message"],#text_editor_textarea) .post:is(.row1,.row2):not(.post_row):not(.sw-post) {
+  background:var(--neutral)!important; color:var(--textColor);
+  border:1px solid var(--neutralDarker); border-radius:8px;
+  padding:16px; margin:12px 0; box-sizing:border-box;
+}
+:is(#topicreview,#topic_review,#topic-review,.topic-review,.topic_review) .postbody,
+body:has(form[name="post"] textarea[name="message"],#text_editor_textarea) .post:is(.row1,.row2) > .postbody {
+  background:var(--neutral); color:var(--textColor); min-width:0;
+  overflow-wrap:anywhere;
+}
