@@ -6398,3 +6398,7 @@ body:has(form[name="post"] textarea[name="message"],#text_editor_textarea) .post
   background:var(--neutral); color:var(--textColor); min-width:0;
   overflow-wrap:anywhere;
 }
+/* SONGWON — Masquer l'ancien bouton de copie */
+.codebox .copyCode {
+    display: none !important;
+}
