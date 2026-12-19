@@ -6402,3 +6402,33 @@ body:has(form[name="post"] textarea[name="message"],#text_editor_textarea) .post
   background:var(--neutral); color:var(--textColor); min-width:0;
   overflow-wrap:anywhere;
 }
+
+
+/* SONGWON — V85.7 : pastille des messages privés non lus */
+.songwon-navigation a.sw-mail-link {
+  position: relative !important;
+  overflow: visible !important;
+}
+.songwon-navigation a.sw-mail-link > span.sw-mail-badge {
+  position: absolute !important;
+  top: -2px !important;
+  right: -3px !important;
+  transform: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  width: auto !important;
+  min-width: 15px !important;
+  height: 15px !important;
+  margin: 0 !important;
+  padding: 0 3px !important;
+  border-radius: 20px !important;
+  background: #ad6355 !important;
+  color: #fff !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  pointer-events: none !important;
+  z-index: 5 !important;
+}
