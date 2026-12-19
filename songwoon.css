@@ -6432,3 +6432,11 @@ body:has(form[name="post"] textarea[name="message"],#text_editor_textarea) .post
   pointer-events: none !important;
   z-index: 5 !important;
 }
+/* ==========================================
+   SONGWON — V85.8
+   CORRECTION DU DOUBLON DE COPIE
+   ========================================== */
+
+.codebox:has(.sw-copy-code) .copyCode {
+    display: none !important;
+}
